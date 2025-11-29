@@ -1,0 +1,725 @@
+2025-11-13 00:56:18,638 [INFO] Generating script for video 1: the future of ai
+2025-11-13 00:56:18,643 [INFO] Video 1: 10% - generating_script - Creating script from your prompt...
+2025-11-13 00:56:24,484 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 00:56:24,502 [INFO] Video 1: 20% - script_complete - Script generated successfully!
+2025-11-13 00:56:24,502 [INFO] \u2705 Script generated successfully.
+2025-11-13 00:56:24,503 [INFO] \U0001f399 Generating audio + images for video 1...
+2025-11-13 00:56:24,506 [INFO] Video 1: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 00:56:26,786 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 00:56:27,627 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 00:56:27,826 [INFO] \u2705 Audio 5 done
+2025-11-13 00:56:27,833 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 00:56:27,837 [INFO] Video 1: 29% - generating_media - Audio 5/5 ready
+2025-11-13 00:56:28,070 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 00:56:29,233 [INFO] \u2705 Audio 4 done
+2025-11-13 00:56:29,245 [INFO] Video 1: 33% - generating_media - Audio 4/5 ready
+2025-11-13 00:56:29,498 [INFO] \u2705 Audio 2 done
+2025-11-13 00:56:29,504 [INFO] Video 1: 37% - generating_media - Audio 2/5 ready
+2025-11-13 00:56:29,630 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 00:56:29,630 [INFO] Retrying request to /images/generations in 0.418301 seconds
+2025-11-13 00:56:30,040 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 00:56:32,788 [INFO] \u2705 Audio 1 done
+2025-11-13 00:56:32,801 [INFO] Video 1: 41% - generating_media - Audio 1/5 ready
+2025-11-13 00:56:33,229 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 00:56:33,230 [INFO] Retrying request to /images/generations in 0.471925 seconds
+2025-11-13 00:56:34,128 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 00:56:34,129 [INFO] Retrying request to /images/generations in 0.753775 seconds
+2025-11-13 00:56:41,891 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 00:56:43,340 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 00:56:43,729 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 00:56:45,900 [INFO] \u2705 Image 3 done
+2025-11-13 00:56:45,951 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 00:56:47,570 [INFO] \u2705 Image 1 done
+2025-11-13 00:56:47,687 [INFO] \u2705 Image 2 done
+2025-11-13 00:56:50,269 [INFO] \u2705 Image 4 done
+2025-11-13 00:56:52,599 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 00:56:56,446 [INFO] \u2705 Image 5 done
+2025-11-13 00:57:04,318 [INFO] \u2705 Audio 3 done
+2025-11-13 00:57:04,328 [INFO] Video 1: 45% - generating_media - Audio 3/5 ready
+2025-11-13 00:57:04,331 [INFO] Video 1: 49% - generating_media - Image 2/5 ready
+2025-11-13 00:57:04,335 [INFO] Video 1: 53% - generating_media - Image 4/5 ready
+2025-11-13 00:57:04,339 [INFO] Video 1: 57% - generating_media - Image 1/5 ready
+2025-11-13 00:57:04,342 [INFO] Video 1: 61% - generating_media - Image 3/5 ready
+2025-11-13 00:57:04,345 [INFO] Video 1: 65% - generating_media - Image 5/5 ready
+2025-11-13 00:57:04,348 [INFO] Video 1: 65% - media_complete - All audio and images ready!
+2025-11-13 00:57:04,348 [INFO] \U0001f39e Creating final video for video 1...
+2025-11-13 00:57:04,351 [INFO] Video 1: 70% - assembling_video - Assembling video from scenes...
+2025-11-13 00:57:04,630 [INFO] Video 1: 70% - assembling_video - Scene 1/5 ready...
+2025-11-13 00:57:04,850 [INFO] Video 1: 73% - assembling_video - Scene 2/5 ready...
+2025-11-13 00:57:05,068 [INFO] Video 1: 76% - assembling_video - Scene 3/5 ready...
+2025-11-13 00:57:05,292 [INFO] Video 1: 79% - assembling_video - Scene 4/5 ready...
+2025-11-13 00:57:05,512 [INFO] Video 1: 82% - assembling_video - Scene 5/5 ready...
+2025-11-13 00:57:05,513 [INFO] \u23f1 Trimmed total video length to ~30s
+2025-11-13 00:57:05,636 [INFO] Video 1: 90% - rendering_video - Rendering final video...
+2025-11-13 00:57:34,578 [INFO] Video 1: 98% - video_complete - Video created successfully!
+2025-11-13 00:57:34,578 [INFO] \u2705 Video saved: storage\videos\video_1_20251113_005705.mp4
+2025-11-13 00:57:34,578 [INFO] \U0001f4e4 Uploading video 1 to YouTube...
+2025-11-13 00:57:34,580 [INFO] Video 1: 96% - uploading - Uploading to YouTube...
+2025-11-13 00:57:34,585 [INFO] file_cache is only supported with oauth2client<4.0.0
+2025-11-13 00:57:46,884 [ERROR] YouTube upload failed: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-13 00:57:46,893 [INFO] Video 1: 95% - upload_failed - Upload failed: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-13 00:57:46,893 [ERROR] Video generation failed for 1: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-13 00:57:46,899 [INFO] Video 1: 0% - failed - Error: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-13 01:09:12,648 [INFO] Generating script for video 2: the future of ai
+2025-11-13 01:09:12,652 [INFO] Video 2: 10% - generating_script - Creating script from your prompt...
+2025-11-13 01:09:17,869 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 01:09:17,883 [INFO] Video 2: 20% - script_complete - Script generated successfully!
+2025-11-13 01:09:17,883 [INFO] \u2705 Script generated successfully.
+2025-11-13 01:09:17,883 [INFO] \U0001f399 Generating audio + images for video 2...
+2025-11-13 01:09:17,887 [INFO] Video 2: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 01:09:20,178 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:09:20,182 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:09:20,433 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:09:20,558 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:09:20,824 [INFO] \u2705 Audio 1 done
+2025-11-13 01:09:20,833 [INFO] \u2705 Audio 3 done
+2025-11-13 01:09:20,835 [INFO] Video 2: 29% - generating_media - Audio 1/5 ready
+2025-11-13 01:09:20,841 [INFO] Video 2: 33% - generating_media - Audio 3/5 ready
+2025-11-13 01:09:21,470 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:09:21,487 [INFO] \u2705 Audio 5 done
+2025-11-13 01:09:21,492 [INFO] Video 2: 37% - generating_media - Audio 5/5 ready
+2025-11-13 01:09:21,532 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 01:09:21,532 [INFO] Retrying request to /images/generations in 0.477754 seconds
+2025-11-13 01:09:21,985 [INFO] \u2705 Audio 4 done
+2025-11-13 01:09:22,002 [INFO] Video 2: 41% - generating_media - Audio 4/5 ready
+2025-11-13 01:09:22,324 [INFO] \u2705 Audio 2 done
+2025-11-13 01:09:22,327 [INFO] Video 2: 45% - generating_media - Audio 2/5 ready
+2025-11-13 01:09:22,446 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 01:09:22,447 [INFO] Retrying request to /images/generations in 0.975467 seconds
+2025-11-13 01:09:22,515 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 01:09:22,516 [INFO] Retrying request to /images/generations in 0.459310 seconds
+2025-11-13 01:09:23,889 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 01:09:23,890 [ERROR] Image 1 failed: Error code: 500 - {'error': {'message': 'The server had an error processing your request. Sorry about that! You can retry your request, or contact us through our help center at help.openai.com if you keep seeing this error. (Please include the request ID req_fcf1c99d111b41908ab391d9e426a7d3 in your email.)', 'type': 'server_error', 'param': None, 'code': None}}
+2025-11-13 01:09:34,382 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:09:34,990 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:09:36,252 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:09:38,234 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:09:38,964 [INFO] \u2705 Image 1 done
+2025-11-13 01:09:39,698 [INFO] \u2705 Image 5 done
+2025-11-13 01:09:41,067 [INFO] \u2705 Image 4 done
+2025-11-13 01:09:42,064 [INFO] \u2705 Image 3 done
+2025-11-13 01:09:42,065 [ERROR] Video generation failed for 2: Error code: 500 - {'error': {'message': 'The server had an error processing your request. Sorry about that! You can retry your request, or contact us through our help center at help.openai.com if you keep seeing this error. (Please include the request ID req_fcf1c99d111b41908ab391d9e426a7d3 in your email.)', 'type': 'server_error', 'param': None, 'code': None}}
+2025-11-13 01:09:42,081 [INFO] Video 2: 0% - failed - Error: Error code: 500 - {'error': {'message': 'The server had an error processing your request. Sorry about that! You can retry your request, or contact us through our help center at help.openai.com if you keep seeing this error. (Please include the request ID req_fcf1c99d111b41908ab391d9e426a7d3 in your email.)', 'type': 'server_error', 'param': None, 'code': None}}
+2025-11-13 01:17:25,642 [INFO] Generating script for video 3: the future of ai
+2025-11-13 01:17:25,654 [INFO] Video 3: 10% - generating_script - Creating script from your prompt...
+2025-11-13 01:17:31,534 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 01:17:31,570 [INFO] Video 3: 20% - script_complete - Script generated successfully!
+2025-11-13 01:17:31,570 [INFO] \u2705 Script generated successfully.
+2025-11-13 01:17:31,570 [INFO] \U0001f399 Generating audio + images for video 3...
+2025-11-13 01:17:31,578 [INFO] Video 3: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 01:17:33,682 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:17:34,054 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:17:34,252 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:17:34,348 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:17:34,412 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:17:34,982 [INFO] \u2705 Audio 4 done
+2025-11-13 01:17:35,003 [INFO] Video 3: 29% - generating_media - Audio 4/5 ready
+2025-11-13 01:17:35,431 [INFO] \u2705 Audio 1 done
+2025-11-13 01:17:35,448 [INFO] Video 3: 33% - generating_media - Audio 1/5 ready
+2025-11-13 01:17:35,588 [INFO] \u2705 Audio 2 done
+2025-11-13 01:17:35,607 [INFO] Video 3: 37% - generating_media - Audio 2/5 ready
+2025-11-13 01:17:35,780 [INFO] \u2705 Audio 5 done
+2025-11-13 01:17:35,797 [INFO] Video 3: 41% - generating_media - Audio 5/5 ready
+2025-11-13 01:17:36,118 [INFO] \u2705 Audio 3 done
+2025-11-13 01:17:36,126 [INFO] Video 3: 45% - generating_media - Audio 3/5 ready
+2025-11-13 01:17:36,234 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 01:17:36,234 [INFO] Retrying request to /images/generations in 0.488285 seconds
+2025-11-13 01:17:47,811 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:17:48,622 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:17:50,355 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:17:51,723 [INFO] \u2705 Image 1 done
+2025-11-13 01:17:51,738 [INFO] Video 3: 49% - generating_media - Image 1/5 ready
+2025-11-13 01:17:52,422 [INFO] \u2705 Image 5 done
+2025-11-13 01:17:52,435 [INFO] Video 3: 53% - generating_media - Image 5/5 ready
+2025-11-13 01:17:54,493 [INFO] \u2705 Image 4 done
+2025-11-13 01:17:54,508 [INFO] Video 3: 57% - generating_media - Image 4/5 ready
+2025-11-13 01:17:55,491 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:18:01,449 [INFO] \u2705 Image 3 done
+2025-11-13 01:18:01,460 [INFO] Video 3: 61% - generating_media - Image 3/5 ready
+2025-11-13 01:18:03,996 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:18:09,752 [INFO] \u2705 Image 2 done
+2025-11-13 01:18:09,764 [INFO] Video 3: 65% - generating_media - Image 2/5 ready
+2025-11-13 01:18:09,768 [INFO] Video 3: 65% - media_complete - All audio and images ready!
+2025-11-13 01:18:09,768 [INFO] \U0001f39e Creating final video for video 3...
+2025-11-13 01:18:09,772 [INFO] Video 3: 70% - assembling_video - Assembling video from scenes...
+2025-11-13 01:18:10,360 [INFO] Video 3: 70% - assembling_video - Scene 1/5 ready...
+2025-11-13 01:18:10,950 [INFO] Video 3: 73% - assembling_video - Scene 2/5 ready...
+2025-11-13 01:18:11,555 [INFO] Video 3: 76% - assembling_video - Scene 3/5 ready...
+2025-11-13 01:18:12,051 [INFO] Video 3: 79% - assembling_video - Scene 4/5 ready...
+2025-11-13 01:18:12,445 [INFO] Video 3: 82% - assembling_video - Scene 5/5 ready...
+2025-11-13 01:18:12,445 [INFO] \U0001f3af Adjusted total length to ~30s
+2025-11-13 01:18:12,608 [INFO] Video 3: 90% - rendering_video - Rendering final video...
+2025-11-13 01:18:52,881 [INFO] Video 3: 98% - video_complete - Video created successfully!
+2025-11-13 01:18:52,881 [INFO] \u2705 Video saved: storage\videos\video_3_20251113_011812.mp4
+2025-11-13 01:18:52,881 [INFO] \U0001f4e4 Uploading video 3 to YouTube...
+2025-11-13 01:18:52,881 [INFO] Video 3: 96% - uploading - Uploading to YouTube...
+2025-11-13 01:19:00,744 [INFO] "GET /?state=JdFlIapUx9Vkf2UgdIIpJoZuMTcaf0&code=4/0Ab32j93f-oDlv1Rx0eabneH-Hlcdns9BWnwAfxk-fXBjQZOllFvzZL0ujeY9SYMurj05kQ&scope=https://www.googleapis.com/auth/youtube.upload HTTP/1.1" 200 65
+2025-11-13 01:19:01,112 [INFO] file_cache is only supported with oauth2client<4.0.0
+2025-11-13 01:19:06,270 [INFO] Video 3: 100% - complete - Upload complete!
+2025-11-13 01:19:06,270 [INFO] \u2705 Uploaded successfully: https://www.youtube.com/watch?v=SfzrtEmQm4U
+2025-11-13 01:19:06,314 [INFO] Video 3: 100% - complete - Video generation complete!
+2025-11-13 01:19:11,456 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:19:16,697 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:19:16,772 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:38:01,581 [INFO] Generating script for video 4: the future of ai
+2025-11-13 01:38:01,587 [INFO] Video 4: 10% - generating_script - Creating script from your prompt...
+2025-11-13 01:38:08,637 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 01:38:08,647 [INFO] Video 4: 20% - script_complete - Script generated successfully!
+2025-11-13 01:38:08,647 [INFO] \u2705 Script generated successfully.
+2025-11-13 01:38:08,647 [INFO] \U0001f399 Generating audio + images for video 4...
+2025-11-13 01:38:08,653 [INFO] Video 4: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 01:38:11,187 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:38:11,350 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:38:11,631 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:38:11,869 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:38:12,911 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:38:13,702 [INFO] \u2705 Audio 3 done
+2025-11-13 01:38:13,712 [INFO] Video 4: 29% - generating_media - Audio 3/5 ready
+2025-11-13 01:38:13,795 [INFO] \u2705 Audio 1 done
+2025-11-13 01:38:13,807 [INFO] Video 4: 33% - generating_media - Audio 1/5 ready
+2025-11-13 01:38:13,952 [INFO] \u2705 Audio 5 done
+2025-11-13 01:38:13,962 [INFO] Video 4: 37% - generating_media - Audio 5/5 ready
+2025-11-13 01:38:14,707 [INFO] \u2705 Audio 2 done
+2025-11-13 01:38:14,721 [INFO] Video 4: 41% - generating_media - Audio 2/5 ready
+2025-11-13 01:38:16,013 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 01:38:16,013 [INFO] Retrying request to /images/generations in 0.415228 seconds
+2025-11-13 01:38:22,583 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:38:24,229 [INFO] \u2705 Audio 4 done
+2025-11-13 01:38:24,241 [INFO] Video 4: 45% - generating_media - Audio 4/5 ready
+2025-11-13 01:38:26,724 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:38:27,673 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:38:28,362 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:38:29,321 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:38:33,152 [INFO] \u2705 Image 5 done
+2025-11-13 01:38:33,163 [INFO] Video 4: 49% - generating_media - Image 5/5 ready
+2025-11-13 01:38:34,006 [INFO] \u2705 Image 4 done
+2025-11-13 01:38:34,012 [INFO] Video 4: 53% - generating_media - Image 4/5 ready
+2025-11-13 01:38:34,989 [INFO] \u2705 Image 3 done
+2025-11-13 01:38:34,997 [INFO] Video 4: 57% - generating_media - Image 3/5 ready
+2025-11-13 01:38:35,976 [INFO] \u2705 Image 2 done
+2025-11-13 01:38:35,980 [INFO] Video 4: 61% - generating_media - Image 2/5 ready
+2025-11-13 01:38:40,295 [INFO] \u2705 Image 1 done
+2025-11-13 01:38:40,303 [INFO] Video 4: 65% - generating_media - Image 1/5 ready
+2025-11-13 01:38:40,303 [INFO] Video 4: 65% - media_complete - All audio and images ready!
+2025-11-13 01:38:40,307 [INFO] \U0001f39e Creating final video for video 4...
+2025-11-13 01:38:40,307 [INFO] Video 4: 70% - assembling_video - Assembling video from scenes...
+2025-11-13 01:38:40,755 [INFO] Video 4: 70% - assembling_video - Scene 1/5 ready...
+2025-11-13 01:38:41,167 [INFO] Video 4: 73% - assembling_video - Scene 2/5 ready...
+2025-11-13 01:38:41,468 [INFO] Video 4: 76% - assembling_video - Scene 3/5 ready...
+2025-11-13 01:38:41,809 [INFO] Video 4: 79% - assembling_video - Scene 4/5 ready...
+2025-11-13 01:38:42,171 [INFO] Video 4: 82% - assembling_video - Scene 5/5 ready...
+2025-11-13 01:38:42,175 [INFO] \U0001f3af Adjusted total length to ~30s
+2025-11-13 01:38:42,379 [INFO] Video 4: 90% - rendering_video - Rendering final video...
+2025-11-13 01:39:14,785 [INFO] Video 4: 98% - video_complete - Video created successfully!
+2025-11-13 01:39:14,785 [INFO] \u2705 Video saved: storage\videos\video_4_20251113_013842.mp4
+2025-11-13 01:39:14,793 [INFO] Video 4: 100% - complete - Video generation complete!
+2025-11-13 01:39:18,148 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:39:18,264 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:40:07,608 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:44:46,088 [INFO] Generating script for video 5: the future of ai
+2025-11-13 01:44:46,096 [INFO] Video 5: 10% - generating_script - Creating script from your prompt...
+2025-11-13 01:44:51,982 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 01:44:51,997 [INFO] Video 5: 20% - script_complete - Script generated successfully!
+2025-11-13 01:44:51,997 [INFO] \u2705 Script generated successfully.
+2025-11-13 01:44:51,997 [INFO] \U0001f399 Generating audio + images for video 5...
+2025-11-13 01:44:52,005 [INFO] Video 5: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 01:44:53,926 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:44:53,986 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:44:54,484 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:44:54,803 [INFO] \u2705 Audio 1 done
+2025-11-13 01:44:54,807 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:44:54,807 [INFO] Video 5: 29% - generating_media - Audio 1/5 ready
+2025-11-13 01:44:55,474 [INFO] \u2705 Audio 2 done
+2025-11-13 01:44:55,486 [INFO] \u2705 Audio 5 done
+2025-11-13 01:44:55,502 [INFO] Video 5: 33% - generating_media - Audio 2/5 ready
+2025-11-13 01:44:55,522 [INFO] Video 5: 37% - generating_media - Audio 5/5 ready
+2025-11-13 01:44:55,854 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:44:56,149 [INFO] \u2705 Audio 4 done
+2025-11-13 01:44:56,156 [INFO] Video 5: 41% - generating_media - Audio 4/5 ready
+2025-11-13 01:44:57,054 [INFO] \u2705 Audio 3 done
+2025-11-13 01:44:57,062 [INFO] Video 5: 45% - generating_media - Audio 3/5 ready
+2025-11-13 01:45:09,875 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:45:10,644 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:45:13,693 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:45:14,730 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:45:15,018 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:45:16,131 [INFO] \u2705 Image 4 done
+2025-11-13 01:45:16,135 [INFO] Video 5: 49% - generating_media - Image 4/5 ready
+2025-11-13 01:45:16,334 [INFO] \u2705 Image 5 done
+2025-11-13 01:45:16,344 [INFO] Video 5: 53% - generating_media - Image 5/5 ready
+2025-11-13 01:45:18,731 [INFO] \u2705 Image 3 done
+2025-11-13 01:45:18,739 [INFO] Video 5: 57% - generating_media - Image 3/5 ready
+2025-11-13 01:45:18,923 [INFO] \u2705 Image 1 done
+2025-11-13 01:45:18,931 [INFO] Video 5: 61% - generating_media - Image 1/5 ready
+2025-11-13 01:45:20,122 [INFO] \u2705 Image 2 done
+2025-11-13 01:45:20,132 [INFO] Video 5: 65% - generating_media - Image 2/5 ready
+2025-11-13 01:45:20,136 [INFO] Video 5: 65% - media_complete - All audio and images ready!
+2025-11-13 01:45:20,136 [INFO] \U0001f39e Creating final video for video 5...
+2025-11-13 01:45:20,140 [INFO] Video 5: 70% - assembling_video - Assembling video from scenes...
+2025-11-13 01:45:20,388 [INFO] Video 5: 70% - assembling_video - Scene 1/5 ready...
+2025-11-13 01:45:20,761 [INFO] Video 5: 73% - assembling_video - Scene 2/5 ready...
+2025-11-13 01:45:21,050 [INFO] Video 5: 76% - assembling_video - Scene 3/5 ready...
+2025-11-13 01:45:21,302 [INFO] Video 5: 79% - assembling_video - Scene 4/5 ready...
+2025-11-13 01:45:21,530 [INFO] Video 5: 82% - assembling_video - Scene 5/5 ready...
+2025-11-13 01:45:21,530 [INFO] \U0001f3af Adjusted total length to ~30s
+2025-11-13 01:45:21,658 [INFO] Video 5: 90% - rendering_video - Rendering final video...
+2025-11-13 01:45:53,681 [INFO] Video 5: 98% - video_complete - Video created successfully!
+2025-11-13 01:45:53,681 [INFO] \u2705 Video saved: storage\videos\video_5_20251113_014521.mp4
+2025-11-13 01:45:53,685 [INFO] Video 5: 100% - complete - Video generation complete!
+2025-11-13 01:45:57,134 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:45:57,278 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:45:59,942 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:45:59,990 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\ProgramData\Miniconda3\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\ProgramData\Miniconda3\lib\asyncio\proactor_events.py", line 162, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-13 01:51:39,783 [INFO] Generating script for video 6: the future of ai
+2025-11-13 01:51:39,791 [INFO] Video 6: 10% - generating_script - Creating script from your prompt...
+2025-11-13 01:51:45,987 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 01:51:46,036 [INFO] Video 6: 20% - script_complete - Script generated successfully!
+2025-11-13 01:51:46,036 [INFO] \u2705 Script generated successfully.
+2025-11-13 01:51:46,036 [INFO] \U0001f399 Generating audio + images for video 6...
+2025-11-13 01:51:46,044 [INFO] Video 6: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 01:51:47,724 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 01:51:47,728 [INFO] Retrying request to /images/generations in 0.386237 seconds
+2025-11-13 01:51:48,114 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:51:48,458 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:51:48,526 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:51:48,574 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:51:48,610 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 01:51:49,369 [ERROR] Audio 0 failed: [Errno 28] No space left on device
+2025-11-13 01:51:49,453 [ERROR] Audio 3 failed: [Errno 28] No space left on device
+2025-11-13 01:51:49,613 [INFO] \u2705 Audio 3 done
+2025-11-13 01:51:49,757 [INFO] \u2705 Audio 5 done
+2025-11-13 01:51:49,885 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 01:51:49,885 [INFO] Retrying request to /images/generations in 0.383865 seconds
+2025-11-13 01:51:50,005 [INFO] \u2705 Audio 2 done
+2025-11-13 01:51:51,283 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 01:51:51,283 [INFO] Retrying request to /images/generations in 0.830382 seconds
+2025-11-13 01:52:05,009 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:52:05,072 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:52:05,645 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:52:08,207 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:52:10,863 [ERROR] Image 2 failed: [Errno 28] No space left on device
+2025-11-13 01:52:11,000 [ERROR] Image 1 failed: [Errno 28] No space left on device
+2025-11-13 01:52:11,036 [ERROR] Image 4 failed: [Errno 28] No space left on device
+2025-11-13 01:52:12,620 [ERROR] Image 0 failed: [Errno 28] No space left on device
+2025-11-13 01:52:30,631 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 520 "
+2025-11-13 01:52:30,631 [INFO] Retrying request to /images/generations in 0.483036 seconds
+2025-11-13 01:52:51,726 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 01:52:57,284 [ERROR] Image 3 failed: [Errno 28] No space left on device
+2025-11-13 01:52:57,284 [ERROR] Video generation failed for 6: [Errno 28] No space left on device
+2025-11-13 01:52:57,297 [INFO] Video 6: 0% - failed - Error: [Errno 28] No space left on device
+2025-11-13 09:59:54,122 [INFO] Generating script for video 7: the future of ai
+2025-11-13 09:59:54,130 [INFO] Video 7: 10% - generating_script - Creating script from your prompt...
+2025-11-13 09:59:58,954 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 09:59:59,011 [INFO] Video 7: 20% - script_complete - Script generated successfully!
+2025-11-13 09:59:59,011 [INFO] \u2705 Script generated successfully.
+2025-11-13 09:59:59,013 [INFO] \U0001f399 Generating audio + images for video 7...
+2025-11-13 09:59:59,020 [INFO] Video 7: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 10:00:01,636 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:00:02,024 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:00:02,420 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:00:02,664 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:00:02,817 [INFO] \u2705 Audio 4 done
+2025-11-13 10:00:02,832 [INFO] Video 7: 29% - generating_media - Audio 4/5 ready
+2025-11-13 10:00:02,980 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:00:03,052 [INFO] \u2705 Audio 1 done
+2025-11-13 10:00:03,075 [INFO] Video 7: 33% - generating_media - Audio 1/5 ready
+2025-11-13 10:00:03,687 [INFO] \u2705 Audio 3 done
+2025-11-13 10:00:03,695 [INFO] Video 7: 37% - generating_media - Audio 3/5 ready
+2025-11-13 10:00:04,279 [INFO] \u2705 Audio 2 done
+2025-11-13 10:00:04,295 [INFO] Video 7: 41% - generating_media - Audio 2/5 ready
+2025-11-13 10:00:04,695 [INFO] \u2705 Audio 5 done
+2025-11-13 10:00:04,707 [INFO] Video 7: 45% - generating_media - Audio 5/5 ready
+2025-11-13 10:00:15,294 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:00:17,623 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:00:18,363 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:00:19,834 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:00:20,402 [INFO] \u2705 Image 2 done
+2025-11-13 10:00:20,415 [INFO] Video 7: 49% - generating_media - Image 2/5 ready
+2025-11-13 10:00:24,189 [INFO] \u2705 Image 3 done
+2025-11-13 10:00:24,202 [INFO] Video 7: 53% - generating_media - Image 3/5 ready
+2025-11-13 10:00:24,222 [INFO] \u2705 Image 5 done
+2025-11-13 10:00:24,230 [INFO] Video 7: 57% - generating_media - Image 5/5 ready
+2025-11-13 10:00:34,119 [INFO] \u2705 Image 4 done
+2025-11-13 10:00:34,149 [INFO] Video 7: 61% - generating_media - Image 4/5 ready
+2025-11-13 10:00:55,293 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 10:00:55,297 [INFO] Retrying request to /images/generations in 0.403746 seconds
+2025-11-13 10:01:13,223 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:01:38,676 [INFO] \u2705 Image 1 done
+2025-11-13 10:01:38,690 [INFO] Video 7: 65% - generating_media - Image 1/5 ready
+2025-11-13 10:01:38,702 [INFO] Video 7: 65% - media_complete - All audio and images ready!
+2025-11-13 10:01:38,702 [INFO] \U0001f39e Creating final video for video 7...
+2025-11-13 10:01:38,710 [INFO] Video 7: 70% - assembling_video - Assembling video from scenes...
+2025-11-13 10:01:39,539 [INFO] Video 7: 70% - assembling_video - Scene 1/5 ready...
+2025-11-13 10:01:40,077 [INFO] Video 7: 73% - assembling_video - Scene 2/5 ready...
+2025-11-13 10:01:40,675 [INFO] Video 7: 76% - assembling_video - Scene 3/5 ready...
+2025-11-13 10:01:41,126 [INFO] Video 7: 79% - assembling_video - Scene 4/5 ready...
+2025-11-13 10:01:41,692 [INFO] Video 7: 82% - assembling_video - Scene 5/5 ready...
+2025-11-13 10:01:41,692 [INFO] \U0001f3af Adjusted total length to ~30s
+2025-11-13 10:01:41,908 [INFO] Video 7: 90% - rendering_video - Rendering final video...
+2025-11-13 10:02:21,956 [INFO] Video 7: 98% - video_complete - Video created successfully!
+2025-11-13 10:02:21,956 [INFO] \u2705 Video saved: storage\videos\video_7_20251113_100141.mp4
+2025-11-13 10:02:21,956 [INFO] \U0001f4e4 Uploading video 7 to YouTube...
+2025-11-13 10:02:21,960 [INFO] Video 7: 96% - uploading - Uploading to YouTube...
+2025-11-13 10:02:22,532 [INFO] file_cache is only supported with oauth2client<4.0.0
+2025-11-13 10:02:34,733 [INFO] Video 7: 100% - complete - Upload complete!
+2025-11-13 10:02:34,733 [INFO] \u2705 Uploaded successfully: https://www.youtube.com/watch?v=TcBFX4g7eKM
+2025-11-13 10:02:34,741 [INFO] Video 7: 100% - complete - Video generation complete!
+2025-11-13 10:02:51,326 [INFO] \U0001f3ac Uploading video 7 to YouTube...
+2025-11-13 10:02:51,326 [INFO] \U0001f4e4 Uploading video 7 to YouTube...
+2025-11-13 10:02:51,342 [INFO] Video 7: 96% - uploading - Uploading to YouTube...
+2025-11-13 10:02:51,386 [INFO] file_cache is only supported with oauth2client<4.0.0
+2025-11-13 10:02:59,718 [INFO] Video 7: 100% - complete - Upload complete!
+2025-11-13 10:02:59,718 [INFO] \u2705 Uploaded successfully: https://www.youtube.com/watch?v=g8cDBiIMLPc
+2025-11-13 10:02:59,730 [INFO] Video 7: 100% - uploaded - Upload complete!
+2025-11-13 10:15:19,154 [INFO] Generating script for video 8: the future of ai
+2025-11-13 10:15:19,162 [INFO] Video 8: 10% - generating_script - Creating script from your prompt...
+2025-11-13 10:15:26,662 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 10:15:26,709 [INFO] Video 8: 20% - script_complete - Script generated successfully!
+2025-11-13 10:15:26,709 [INFO] \u2705 Script generated successfully.
+2025-11-13 10:15:26,709 [INFO] \U0001f399 Generating audio + images for video 8...
+2025-11-13 10:15:26,717 [INFO] Video 8: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 10:15:29,377 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:15:29,385 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:15:29,393 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:15:29,401 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:15:29,800 [INFO] \u2705 Audio 3 done
+2025-11-13 10:15:29,816 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 10:15:29,816 [INFO] Video 8: 29% - generating_media - Audio 3/5 ready
+2025-11-13 10:15:30,214 [INFO] \u2705 Audio 2 done
+2025-11-13 10:15:30,237 [INFO] Video 8: 33% - generating_media - Audio 2/5 ready
+2025-11-13 10:15:30,578 [INFO] \u2705 Audio 5 done
+2025-11-13 10:15:30,590 [INFO] Video 8: 37% - generating_media - Audio 5/5 ready
+2025-11-13 10:15:30,818 [INFO] \u2705 Audio 4 done
+2025-11-13 10:15:30,836 [INFO] Video 8: 41% - generating_media - Audio 4/5 ready
+2025-11-13 10:15:31,326 [INFO] \u2705 Audio 1 done
+2025-11-13 10:15:31,338 [INFO] Video 8: 45% - generating_media - Audio 1/5 ready
+2025-11-13 10:15:39,723 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:15:41,169 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:15:43,217 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:15:44,735 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:15:45,080 [INFO] \u2705 Image 1 done
+2025-11-13 10:15:45,088 [INFO] Video 8: 49% - generating_media - Image 1/5 ready
+2025-11-13 10:15:45,192 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 10:15:45,591 [INFO] \u2705 Image 2 done
+2025-11-13 10:15:45,599 [INFO] Video 8: 53% - generating_media - Image 2/5 ready
+2025-11-13 10:15:48,191 [INFO] \u2705 Image 3 done
+2025-11-13 10:15:48,199 [INFO] Video 8: 57% - generating_media - Image 3/5 ready
+2025-11-13 10:15:49,726 [INFO] \u2705 Image 4 done
+2025-11-13 10:15:49,738 [INFO] Video 8: 61% - generating_media - Image 4/5 ready
+2025-11-13 13:54:14,651 [INFO] Generating script for video 9: the future of ai
+2025-11-13 13:54:14,666 [INFO] Video 9: 10% - generating_script - Creating script from your prompt...
+2025-11-13 13:54:18,073 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 13:54:18,076 [INFO] Retrying request to /chat/completions in 0.415164 seconds
+2025-11-13 13:54:19,581 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 13:54:19,582 [INFO] Retrying request to /chat/completions in 0.921707 seconds
+2025-11-13 13:54:21,428 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 13:54:21,438 [ERROR] Script generation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 13:54:21,439 [ERROR] Video generation failed for 9: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 13:54:21,454 [INFO] Video 9: 0% - failed - Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 13:56:18,725 [INFO] Generating script for video 10: the future of ai
+2025-11-13 13:56:18,735 [INFO] Video 10: 10% - generating_script - Creating script from your prompt...
+2025-11-13 13:56:25,152 [INFO] Retrying request to /chat/completions in 0.439476 seconds
+2025-11-13 13:56:32,343 [INFO] Retrying request to /chat/completions in 0.828370 seconds
+2025-11-13 13:56:35,819 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 13:56:35,821 [ERROR] Script generation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 13:56:35,822 [ERROR] Video generation failed for 10: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 13:56:35,837 [INFO] Video 10: 0% - failed - Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 20:16:55,309 [INFO] Generating script for video 11: the future of ai 
+2025-11-13 20:16:55,315 [INFO] Video 11: 10% - generating_script - Creating script from your prompt...
+2025-11-13 20:16:57,610 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 20:16:57,611 [INFO] Retrying request to /chat/completions in 0.460285 seconds
+2025-11-13 20:16:58,947 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 20:16:58,948 [INFO] Retrying request to /chat/completions in 0.975388 seconds
+2025-11-13 20:17:00,854 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 20:17:00,856 [ERROR] Script generation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 20:17:00,856 [ERROR] Video generation failed for 11: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 20:17:00,867 [INFO] Video 11: 0% - failed - Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:20:47,973 [INFO] Generating script for video 12: the future of ai 
+2025-11-13 22:20:47,981 [INFO] Video 12: 10% - generating_script - Creating script from your prompt...
+2025-11-13 22:20:50,488 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 22:20:50,488 [INFO] Retrying request to /chat/completions in 0.490670 seconds
+2025-11-13 22:20:52,120 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 22:20:52,120 [INFO] Retrying request to /chat/completions in 0.774529 seconds
+2025-11-13 22:20:53,747 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 22:20:53,747 [ERROR] Script generation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:20:53,751 [ERROR] Video generation failed for 12: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:20:53,777 [INFO] Video 12: 0% - failed - Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:23:04,035 [INFO] Generating script for video 13: the future of ai 
+2025-11-13 22:23:04,059 [INFO] Video 13: 10% - generating_script - Creating script from your prompt...
+2025-11-13 22:23:05,654 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 22:23:05,654 [INFO] Retrying request to /chat/completions in 0.455988 seconds
+2025-11-13 22:23:06,471 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 22:23:06,471 [INFO] Retrying request to /chat/completions in 0.967316 seconds
+2025-11-13 22:23:08,417 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 22:23:08,421 [ERROR] Script generation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:23:08,421 [ERROR] Video generation failed for 13: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:23:08,453 [INFO] Video 13: 0% - failed - Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:27:51,119 [INFO] Generating script for video 14: the future of ai 
+2025-11-13 22:27:51,131 [INFO] Video 14: 10% - generating_script - Creating script from your prompt...
+2025-11-13 22:27:53,194 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 22:27:53,194 [INFO] Retrying request to /chat/completions in 0.478515 seconds
+2025-11-13 22:27:54,039 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 22:27:54,039 [INFO] Retrying request to /chat/completions in 0.966105 seconds
+2025-11-13 22:27:55,455 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-13 22:27:55,455 [ERROR] Script generation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:27:55,455 [ERROR] Video generation failed for 14: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:27:55,477 [INFO] Video 14: 0% - failed - Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-13 22:41:22,065 [INFO] Generating script for video 15: the future of ai 
+2025-11-13 22:41:22,077 [INFO] Video 15: 10% - generating_script - Creating script from your prompt...
+2025-11-13 22:41:29,099 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 22:41:29,144 [INFO] Video 15: 20% - script_complete - Script generated successfully!
+2025-11-13 22:41:29,148 [INFO] \u2705 Script generated successfully.
+2025-11-13 22:41:29,148 [INFO] \U0001f399 Generating audio + images for video 15...
+2025-11-13 22:41:29,152 [INFO] Video 15: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 22:41:30,242 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:30,246 [ERROR] Audio 3 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:30,367 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:30,379 [ERROR] Audio 2 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:30,387 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:30,391 [ERROR] Audio 5 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:30,755 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:30,755 [ERROR] Audio 4 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:30,767 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:30,767 [ERROR] Audio 0 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:30,952 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:30,956 [ERROR] Audio 1 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:31,368 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:31,372 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:31,372 [ERROR] Audio 8 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:31,481 [ERROR] Audio 7 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:31,629 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:31,637 [ERROR] Audio 6 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:32,086 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:41:32,086 [ERROR] Audio 9 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:41:44,276 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:41:44,815 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:41:44,847 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:41:45,618 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:41:48,196 [INFO] \u2705 Image 5 done
+2025-11-13 22:41:48,339 [INFO] \u2705 Image 6 done
+2025-11-13 22:41:48,431 [INFO] \u2705 Image 2 done
+2025-11-13 22:41:48,904 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:41:49,681 [INFO] \u2705 Image 4 done
+2025-11-13 22:41:52,759 [INFO] \u2705 Image 3 done
+2025-11-13 22:41:53,019 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:41:56,495 [INFO] \u2705 Image 1 done
+2025-11-13 22:42:00,508 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:42:01,867 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:42:04,571 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:42:04,784 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:42:05,538 [INFO] \u2705 Image 9 done
+2025-11-13 22:42:08,124 [INFO] \u2705 Image 8 done
+2025-11-13 22:42:08,283 [INFO] \u2705 Image 10 done
+2025-11-13 22:42:10,199 [INFO] \u2705 Image 7 done
+2025-11-13 22:42:10,203 [ERROR] Video generation failed for 15: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:42:10,223 [INFO] Video 15: 0% - failed - Error: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:44:31,953 [INFO] Generating script for video 16: the future of ai 
+2025-11-13 22:44:31,965 [INFO] Video 16: 10% - generating_script - Creating script from your prompt...
+2025-11-13 22:44:41,427 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 22:44:41,464 [INFO] Video 16: 20% - script_complete - Script generated successfully!
+2025-11-13 22:44:41,464 [INFO] \u2705 Script generated successfully.
+2025-11-13 22:44:41,464 [INFO] \U0001f399 Generating audio + images for video 16...
+2025-11-13 22:44:41,472 [INFO] Video 16: 25% - generating_media - Creating audio and visuals in parallel...
+2025-11-13 22:44:42,447 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:44:42,451 [ERROR] Audio 2 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:44:42,511 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:44:42,511 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:44:42,515 [ERROR] Audio 0 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:44:42,519 [ERROR] Audio 3 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:44:42,583 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:44:42,599 [ERROR] Audio 1 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:44:42,727 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 22:44:42,735 [ERROR] Audio 4 failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:44:56,608 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:44:56,793 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:44:56,984 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:44:57,104 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:45:00,320 [INFO] \u2705 Image 2 done
+2025-11-13 22:45:00,673 [INFO] \u2705 Image 3 done
+2025-11-13 22:45:00,801 [INFO] \u2705 Image 1 done
+2025-11-13 22:45:00,960 [INFO] \u2705 Image 4 done
+2025-11-13 22:45:11,426 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 22:45:15,193 [INFO] \u2705 Image 5 done
+2025-11-13 22:45:15,193 [ERROR] Video generation failed for 16: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 22:45:15,218 [INFO] Video 16: 0% - failed - Error: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:23:29,638 [INFO] Generating script for video 17: the future of ai 
+2025-11-13 23:23:29,658 [INFO] Video 17: 10% - generating_script - Creating script from your prompt...
+2025-11-13 23:23:39,727 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 23:23:39,769 [INFO] Video 17: 20% - script_complete - Script generated successfully!
+2025-11-13 23:23:39,769 [INFO] \u2705 Script generated successfully.
+2025-11-13 23:23:39,769 [INFO] \U0001f399 Generating audio + images for video 17...
+2025-11-13 23:23:39,777 [INFO] Video 17: 25% - generating_media - Creating audio and visuals...
+2025-11-13 23:23:39,781 [INFO] Video 17: 25% - generating_media - Generating audio 1/14...
+2025-11-13 23:23:40,853 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 23:23:40,853 [ERROR] \u274c Audio generation failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:23:40,857 [ERROR] Video generation failed for 17: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:23:40,873 [INFO] Video 17: 0% - failed - Error: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:28:46,739 [INFO] Generating script for video 18: the future of ai 
+2025-11-13 23:28:46,747 [INFO] Video 18: 10% - generating_script - Creating script from your prompt...
+2025-11-13 23:28:53,685 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 23:28:53,726 [INFO] Video 18: 20% - script_complete - Script generated successfully!
+2025-11-13 23:28:53,726 [INFO] \u2705 Script generated successfully.
+2025-11-13 23:28:53,726 [INFO] \U0001f399 Generating audio + images for video 18...
+2025-11-13 23:28:53,734 [INFO] Video 18: 25% - generating_media - Creating audio and visuals...
+2025-11-13 23:28:53,734 [INFO] Video 18: 25% - generating_media - Generating audio 1/5...
+2025-11-13 23:28:54,708 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 23:28:54,708 [ERROR] \u274c Audio generation failed: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:28:54,712 [ERROR] Video generation failed for 18: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:28:54,731 [INFO] Video 18: 0% - failed - Error: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:37:38,560 [INFO] \U0001f525 generate_video_task STARTED for video 19
+2025-11-13 23:37:38,560 [INFO] Launched generation thread for video 19
+2025-11-13 23:37:38,580 [INFO] Video 19: 1% - started - Task launched
+2025-11-13 23:37:38,580 [INFO] Generating script for video 19: the future of ai 
+2025-11-13 23:37:38,592 [INFO] Video 19: 10% - generating_script - Creating script from your prompt...
+2025-11-13 23:37:45,245 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 23:37:45,283 [INFO] Video 19: 20% - script_complete - Script generated successfully!
+2025-11-13 23:37:45,283 [INFO] Script generated for 19
+2025-11-13 23:37:45,287 [INFO] Generating audio + images for video 19...
+2025-11-13 23:37:45,299 [INFO] Video 19: 25% - generating_media - Creating audio and visuals...
+2025-11-13 23:37:45,311 [INFO] Video 19: 25% - generating_media - Generating audio 1/5...
+2025-11-13 23:37:45,311 [INFO] [19] Generating audio for scene 1/5
+2025-11-13 23:37:46,372 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 400 Bad Request"
+2025-11-13 23:37:46,372 [ERROR] Audio generation failed for video 19, scene 0: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:37:46,376 [ERROR] Video generation failed for 19: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:37:46,397 [INFO] Video 19: 0% - failed - Error: Error code: 400 - {'error': {'message': '[{\'type\': \'enum\', \'loc\': (\'body\', \'voice\'), \'msg\': "Input should be \'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'", \'input\': \'male_en\', \'ctx\': {\'expected\': "\'nova\', \'shimmer\', \'echo\', \'onyx\', \'fable\', \'alloy\', \'ash\', \'sage\' or \'coral\'"}}]', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-11-13 23:45:10,813 [INFO] \U0001f525 generate_video_task STARTED for video 20
+2025-11-13 23:45:10,813 [INFO] Launched generation thread for video 20
+2025-11-13 23:45:10,825 [INFO] Video 20: 1% - started - Task launched
+2025-11-13 23:45:10,829 [INFO] Generating script for video 20: the future of ai 
+2025-11-13 23:45:10,841 [INFO] Video 20: 10% - generating_script - Creating script from your prompt...
+2025-11-13 23:45:16,193 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-13 23:45:16,230 [INFO] Video 20: 20% - script_complete - Script generated successfully!
+2025-11-13 23:45:16,230 [INFO] Script generated for 20
+2025-11-13 23:45:16,230 [INFO] Generating audio + images for video 20...
+2025-11-13 23:45:16,238 [INFO] Video 20: 25% - generating_media - Creating audio and visuals...
+2025-11-13 23:45:16,242 [WARNING] Invalid voice 'male_en', defaulting to 'alloy'
+2025-11-13 23:45:16,242 [INFO] Video 20: 25% - generating_media - Generating audio 1/5...
+2025-11-13 23:45:16,242 [INFO] [20] Generating audio for scene 1/5
+2025-11-13 23:45:18,978 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 23:45:19,515 [INFO] [20] Audio saved: storage\audio\video_20_scene_0.mp3
+2025-11-13 23:45:19,530 [INFO] Video 20: 40% - generating_media - Generating image 1/5...
+2025-11-13 23:45:19,546 [INFO] [20] Generating image for scene 1/5
+2025-11-13 23:45:32,599 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 23:45:46,433 [INFO] [20] Image saved: storage\images\video_20_scene_0.png
+2025-11-13 23:45:46,441 [INFO] Video 20: 29% - generating_media - Generating audio 2/5...
+2025-11-13 23:45:46,441 [INFO] [20] Generating audio for scene 2/5
+2025-11-13 23:45:49,596 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 23:45:50,476 [INFO] [20] Audio saved: storage\audio\video_20_scene_1.mp3
+2025-11-13 23:45:50,489 [INFO] Video 20: 44% - generating_media - Generating image 2/5...
+2025-11-13 23:45:50,493 [INFO] [20] Generating image for scene 2/5
+2025-11-13 23:46:02,399 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 23:46:12,131 [INFO] [20] Image saved: storage\images\video_20_scene_1.png
+2025-11-13 23:46:12,144 [INFO] Video 20: 33% - generating_media - Generating audio 3/5...
+2025-11-13 23:46:12,144 [INFO] [20] Generating audio for scene 3/5
+2025-11-13 23:46:14,473 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 23:46:15,421 [INFO] [20] Audio saved: storage\audio\video_20_scene_2.mp3
+2025-11-13 23:46:15,435 [INFO] Video 20: 48% - generating_media - Generating image 3/5...
+2025-11-13 23:46:15,435 [INFO] [20] Generating image for scene 3/5
+2025-11-13 23:46:30,148 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 23:46:44,969 [INFO] [20] Image saved: storage\images\video_20_scene_2.png
+2025-11-13 23:46:44,983 [INFO] Video 20: 37% - generating_media - Generating audio 4/5...
+2025-11-13 23:46:44,983 [INFO] [20] Generating audio for scene 4/5
+2025-11-13 23:46:47,349 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 23:46:48,184 [INFO] [20] Audio saved: storage\audio\video_20_scene_3.mp3
+2025-11-13 23:46:48,197 [INFO] Video 20: 52% - generating_media - Generating image 4/5...
+2025-11-13 23:46:48,197 [INFO] [20] Generating image for scene 4/5
+2025-11-13 23:47:07,726 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 23:47:27,085 [INFO] [20] Image saved: storage\images\video_20_scene_3.png
+2025-11-13 23:47:27,099 [INFO] Video 20: 41% - generating_media - Generating audio 5/5...
+2025-11-13 23:47:27,099 [INFO] [20] Generating audio for scene 5/5
+2025-11-13 23:47:30,944 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-13 23:47:33,027 [INFO] [20] Audio saved: storage\audio\video_20_scene_4.mp3
+2025-11-13 23:47:33,046 [INFO] Video 20: 56% - generating_media - Generating image 5/5...
+2025-11-13 23:47:33,046 [INFO] [20] Generating image for scene 5/5
+2025-11-13 23:47:34,251 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 500 Internal Server Error"
+2025-11-13 23:47:34,251 [INFO] Retrying request to /images/generations in 0.407600 seconds
+2025-11-13 23:47:48,542 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-13 23:48:01,225 [INFO] [20] Image saved: storage\images\video_20_scene_4.png
+2025-11-13 23:48:01,236 [INFO] Video 20: 65% - media_complete - All audio and images ready!
+2025-11-13 23:48:01,244 [INFO] Creating final video for video 20...
+2025-11-13 23:48:01,256 [INFO] Video 20: 70% - assembling_video - Assembling video from scenes...
+2025-11-13 23:48:01,910 [INFO] Video 20: 73% - assembling_video - Scene 1/5 ready
+2025-11-13 23:48:02,420 [INFO] Video 20: 76% - assembling_video - Scene 2/5 ready
+2025-11-13 23:48:02,911 [INFO] Video 20: 79% - assembling_video - Scene 3/5 ready
+2025-11-13 23:48:03,370 [INFO] Video 20: 82% - assembling_video - Scene 4/5 ready
+2025-11-13 23:48:03,838 [INFO] Video 20: 85% - assembling_video - Scene 5/5 ready
+2025-11-13 23:48:03,838 [INFO] Adjusted total length from 47.6s to ~30s
+2025-11-13 23:48:04,046 [INFO] Video 20: 90% - rendering_video - Rendering final video...
+2025-11-13 23:48:36,629 [INFO] Video 20: 98% - video_complete - Video created successfully!
+2025-11-13 23:48:36,633 [INFO] Video saved: storage\videos\video_20_20251113_234804.mp4
+2025-11-13 23:48:36,633 [INFO] Uploading video 20 to YouTube...
+2025-11-13 23:48:36,633 [INFO] Video 20: 96% - uploading - Uploading to YouTube...
+2025-11-13 23:48:37,104 [INFO] file_cache is only supported with oauth2client<4.0.0
+2025-11-13 23:48:42,572 [INFO] Video 20: 100% - complete - Upload complete!
+2025-11-13 23:48:42,572 [INFO] Uploaded successfully: https://www.youtube.com/watch?v=_wzd-kee4gM
+2025-11-13 23:48:42,584 [INFO] Video 20: 100% - complete - Video generation complete!

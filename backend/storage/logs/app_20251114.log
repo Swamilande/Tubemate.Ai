@@ -1,0 +1,250 @@
+2025-11-14 00:01:26,745 [INFO] \U0001f525 generate_video_task STARTED for video 21
+2025-11-14 00:01:26,745 [INFO] Launched generation thread for video 21
+2025-11-14 00:01:26,765 [INFO] Video 21: 1% - started - Task launched
+2025-11-14 00:01:26,765 [INFO] Generating script for video 21: the future of ai 
+2025-11-14 00:01:26,777 [INFO] Video 21: 10% - generating_script - Creating script from your prompt...
+2025-11-14 00:01:34,036 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-14 00:01:34,077 [INFO] Video 21: 20% - script_complete - Script generated successfully!
+2025-11-14 00:01:34,077 [INFO] Script generated for 21
+2025-11-14 00:01:34,081 [INFO] Generating audio + images for video 21...
+2025-11-14 00:01:34,089 [INFO] Video 21: 25% - generating_media - Creating audio and visuals...
+2025-11-14 00:01:34,089 [WARNING] Invalid voice 'male_en', defaulting to 'alloy'
+2025-11-14 00:01:34,093 [INFO] Video 21: 25% - generating_media - Generating audio 1/5...
+2025-11-14 00:01:34,093 [INFO] [21] Generating audio for scene 1/5
+2025-11-14 00:01:37,721 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:01:39,268 [INFO] [21] Audio saved: storage\audio\video_21_scene_0.mp3
+2025-11-14 00:01:39,282 [INFO] Video 21: 40% - generating_media - Generating image 1/5...
+2025-11-14 00:01:39,286 [INFO] [21] Generating image for scene 1/5
+2025-11-14 00:01:52,485 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:02:09,340 [INFO] [21] Image saved: storage\images\video_21_scene_0.png
+2025-11-14 00:02:09,354 [INFO] Video 21: 29% - generating_media - Generating audio 2/5...
+2025-11-14 00:02:09,354 [INFO] [21] Generating audio for scene 2/5
+2025-11-14 00:02:11,740 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:02:14,258 [INFO] [21] Audio saved: storage\audio\video_21_scene_1.mp3
+2025-11-14 00:02:14,270 [INFO] Video 21: 44% - generating_media - Generating image 2/5...
+2025-11-14 00:02:14,274 [INFO] [21] Generating image for scene 2/5
+2025-11-14 00:02:28,407 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:02:32,755 [INFO] [21] Image saved: storage\images\video_21_scene_1.png
+2025-11-14 00:02:32,769 [INFO] Video 21: 33% - generating_media - Generating audio 3/5...
+2025-11-14 00:02:32,769 [INFO] [21] Generating audio for scene 3/5
+2025-11-14 00:02:36,192 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:02:37,197 [INFO] [21] Audio saved: storage\audio\video_21_scene_2.mp3
+2025-11-14 00:02:37,209 [INFO] Video 21: 48% - generating_media - Generating image 3/5...
+2025-11-14 00:02:37,209 [INFO] [21] Generating image for scene 3/5
+2025-11-14 00:02:48,289 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:03:17,832 [INFO] [21] Image saved: storage\images\video_21_scene_2.png
+2025-11-14 00:03:17,859 [INFO] Video 21: 37% - generating_media - Generating audio 4/5...
+2025-11-14 00:03:17,871 [INFO] [21] Generating audio for scene 4/5
+2025-11-14 00:03:20,221 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:03:21,417 [INFO] [21] Audio saved: storage\audio\video_21_scene_3.mp3
+2025-11-14 00:03:21,434 [INFO] Video 21: 52% - generating_media - Generating image 4/5...
+2025-11-14 00:03:21,435 [INFO] [21] Generating image for scene 4/5
+2025-11-14 00:03:35,172 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:03:44,101 [INFO] [21] Image saved: storage\images\video_21_scene_3.png
+2025-11-14 00:03:44,125 [INFO] Video 21: 41% - generating_media - Generating audio 5/5...
+2025-11-14 00:03:44,125 [INFO] [21] Generating audio for scene 5/5
+2025-11-14 00:03:46,131 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:03:47,817 [INFO] [21] Audio saved: storage\audio\video_21_scene_4.mp3
+2025-11-14 00:03:47,832 [INFO] Video 21: 56% - generating_media - Generating image 5/5...
+2025-11-14 00:03:47,832 [INFO] [21] Generating image for scene 5/5
+2025-11-14 00:04:02,410 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:04:14,175 [INFO] [21] Image saved: storage\images\video_21_scene_4.png
+2025-11-14 00:04:14,190 [INFO] Video 21: 65% - media_complete - All audio and images ready!
+2025-11-14 00:04:14,194 [INFO] Creating final video for video 21...
+2025-11-14 00:04:14,206 [INFO] Video 21: 70% - assembling_video - Assembling video from scenes...
+2025-11-14 00:04:14,675 [INFO] Video 21: 73% - assembling_video - Scene 1/5 ready
+2025-11-14 00:04:15,173 [INFO] Video 21: 76% - assembling_video - Scene 2/5 ready
+2025-11-14 00:04:15,668 [INFO] Video 21: 79% - assembling_video - Scene 3/5 ready
+2025-11-14 00:04:16,190 [INFO] Video 21: 82% - assembling_video - Scene 4/5 ready
+2025-11-14 00:04:16,667 [INFO] Video 21: 85% - assembling_video - Scene 5/5 ready
+2025-11-14 00:04:16,667 [INFO] Adjusted total length from 65.0s to ~30s
+2025-11-14 00:04:16,863 [INFO] Video 21: 90% - rendering_video - Rendering final video...
+2025-11-14 00:04:47,574 [INFO] Video 21: 98% - video_complete - Video created successfully!
+2025-11-14 00:04:47,574 [INFO] Video saved: storage\videos\video_21_20251114_000416.mp4
+2025-11-14 00:04:47,578 [INFO] Uploading video 21 to YouTube...
+2025-11-14 00:04:47,578 [INFO] Video 21: 96% - uploading - Uploading to YouTube...
+2025-11-14 00:04:47,599 [INFO] file_cache is only supported with oauth2client<4.0.0
+2025-11-14 00:04:53,814 [INFO] Video 21: 100% - complete - Upload complete!
+2025-11-14 00:04:53,814 [INFO] Uploaded successfully: https://www.youtube.com/watch?v=FO7g0ilLpC0
+2025-11-14 00:04:53,822 [INFO] Video 21: 100% - complete - Video generation complete!
+2025-11-14 00:17:11,054 [ERROR] Failed to start video generation: save_video_data() missing 3 required positional arguments: 'style', 'duration', and 'voice'
+2025-11-14 00:20:58,242 [INFO] \U0001f525 generate_video_task STARTED for video 23
+2025-11-14 00:20:58,262 [INFO] Video 23: 1% - started - Task launched
+2025-11-14 00:20:58,262 [INFO] Generating script for video 23: the future of ai 
+2025-11-14 00:20:58,298 [INFO] Video 23: 10% - generating_script - Creating script from your prompt...
+2025-11-14 00:21:06,002 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-14 00:21:06,042 [INFO] Video 23: 20% - script_complete - Script generated successfully!
+2025-11-14 00:21:06,042 [INFO] Script generated for 23
+2025-11-14 00:21:06,042 [INFO] Generating audio + images for video 23...
+2025-11-14 00:21:06,054 [INFO] Video 23: 25% - generating_media - Creating audio and visuals...
+2025-11-14 00:21:06,058 [WARNING] Invalid voice 'male_en', defaulting to 'alloy'
+2025-11-14 00:21:06,058 [INFO] Video 23: 25% - generating_media - Generating audio 1/5...
+2025-11-14 00:21:06,066 [INFO] [23] Generating audio for scene 1/5
+2025-11-14 00:21:08,461 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:21:10,975 [INFO] [23] Audio saved: storage\audio\video_23_scene_0.mp3
+2025-11-14 00:21:10,983 [INFO] Video 23: 40% - generating_media - Generating image 1/5...
+2025-11-14 00:21:10,987 [INFO] [23] Generating image for scene 1/5
+2025-11-14 00:21:25,474 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:21:41,844 [INFO] [23] Image saved: storage\images\video_23_scene_0.png
+2025-11-14 00:21:41,857 [INFO] Video 23: 29% - generating_media - Generating audio 2/5...
+2025-11-14 00:21:41,857 [INFO] [23] Generating audio for scene 2/5
+2025-11-14 00:21:44,504 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:21:46,126 [INFO] [23] Audio saved: storage\audio\video_23_scene_1.mp3
+2025-11-14 00:21:46,142 [INFO] Video 23: 44% - generating_media - Generating image 2/5...
+2025-11-14 00:21:46,146 [INFO] [23] Generating image for scene 2/5
+2025-11-14 00:22:02,218 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:22:08,274 [INFO] [23] Image saved: storage\images\video_23_scene_1.png
+2025-11-14 00:22:08,286 [INFO] Video 23: 33% - generating_media - Generating audio 3/5...
+2025-11-14 00:22:08,290 [INFO] [23] Generating audio for scene 3/5
+2025-11-14 00:22:10,455 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:22:11,559 [INFO] [23] Audio saved: storage\audio\video_23_scene_2.mp3
+2025-11-14 00:22:11,575 [INFO] Video 23: 48% - generating_media - Generating image 3/5...
+2025-11-14 00:22:11,575 [INFO] [23] Generating image for scene 3/5
+2025-11-14 00:22:25,842 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:22:30,490 [INFO] [23] Image saved: storage\images\video_23_scene_2.png
+2025-11-14 00:22:30,504 [INFO] Video 23: 37% - generating_media - Generating audio 4/5...
+2025-11-14 00:22:30,504 [INFO] [23] Generating audio for scene 4/5
+2025-11-14 00:22:32,544 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:22:35,193 [INFO] [23] Audio saved: storage\audio\video_23_scene_3.mp3
+2025-11-14 00:22:35,210 [INFO] Video 23: 52% - generating_media - Generating image 4/5...
+2025-11-14 00:22:35,214 [INFO] [23] Generating image for scene 4/5
+2025-11-14 00:22:49,732 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:22:55,453 [INFO] [23] Image saved: storage\images\video_23_scene_3.png
+2025-11-14 00:22:55,467 [INFO] Video 23: 41% - generating_media - Generating audio 5/5...
+2025-11-14 00:22:55,468 [INFO] [23] Generating audio for scene 5/5
+2025-11-14 00:22:58,237 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:23:00,584 [INFO] [23] Audio saved: storage\audio\video_23_scene_4.mp3
+2025-11-14 00:23:00,603 [INFO] Video 23: 56% - generating_media - Generating image 5/5...
+2025-11-14 00:23:00,603 [INFO] [23] Generating image for scene 5/5
+2025-11-14 00:23:16,563 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:23:32,646 [INFO] [23] Image saved: storage\images\video_23_scene_4.png
+2025-11-14 00:23:32,658 [INFO] Video 23: 65% - media_complete - All audio and images ready!
+2025-11-14 00:23:32,670 [INFO] Creating final video for video 23...
+2025-11-14 00:23:32,690 [INFO] Video 23: 70% - assembling_video - Assembling video from scenes...
+2025-11-14 00:23:33,264 [INFO] Video 23: 73% - assembling_video - Scene 1/5 ready
+2025-11-14 00:23:33,694 [INFO] Video 23: 76% - assembling_video - Scene 2/5 ready
+2025-11-14 00:23:34,275 [INFO] Video 23: 79% - assembling_video - Scene 3/5 ready
+2025-11-14 00:23:34,929 [INFO] Video 23: 82% - assembling_video - Scene 4/5 ready
+2025-11-14 00:23:35,350 [INFO] Video 23: 85% - assembling_video - Scene 5/5 ready
+2025-11-14 00:23:35,350 [INFO] Adjusted total length from 72.7s to ~30s
+2025-11-14 00:23:35,535 [INFO] Video 23: 90% - rendering_video - Rendering final video...
+2025-11-14 00:24:27,998 [INFO] Video 23: 98% - video_complete - Video created successfully!
+2025-11-14 00:24:27,999 [INFO] Video saved: storage\videos\video_23_20251114_002335.mp4
+2025-11-14 00:24:28,000 [INFO] Uploading video 23 to YouTube...
+2025-11-14 00:24:28,005 [INFO] Video 23: 96% - uploading - Uploading to YouTube...
+2025-11-14 00:24:28,051 [INFO] file_cache is only supported with oauth2client<4.0.0
+2025-11-14 00:24:32,555 [INFO] Video 23: 100% - complete - Upload complete!
+2025-11-14 00:24:32,556 [INFO] Uploaded successfully: https://www.youtube.com/watch?v=CidMyveyKvM
+2025-11-14 00:24:32,568 [INFO] Video 23: 100% - complete - Video generation complete!
+2025-11-14 00:33:32,270 [INFO] \U0001f525 generate_video_task STARTED for video 24
+2025-11-14 00:33:32,286 [INFO] Video 24: 1% - started - Task launched
+2025-11-14 00:33:32,286 [INFO] Generating script for video 24: the future of ai 
+2025-11-14 00:33:32,298 [INFO] Video 24: 10% - generating_script - Creating script from your prompt...
+2025-11-14 00:33:38,333 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-14 00:33:38,353 [INFO] Video 24: 20% - script_complete - Script generated successfully!
+2025-11-14 00:33:38,353 [INFO] Script generated for 24
+2025-11-14 00:33:38,353 [INFO] Generating audio + images for video 24...
+2025-11-14 00:33:38,361 [INFO] Video 24: 25% - generating_media - Creating audio and visuals...
+2025-11-14 00:33:38,361 [WARNING] Invalid voice 'male_en', defaulting to 'alloy'
+2025-11-14 00:33:38,365 [INFO] Video 24: 25% - generating_media - Generating audio 1/5...
+2025-11-14 00:33:38,365 [INFO] [24] Generating audio for scene 1/5
+2025-11-14 00:33:41,714 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:33:42,905 [INFO] [24] Audio saved: storage\audio\video_24_scene_0.mp3
+2025-11-14 00:33:42,917 [INFO] Video 24: 40% - generating_media - Generating image 1/5...
+2025-11-14 00:33:42,921 [INFO] [24] Generating image for scene 1/5
+2025-11-14 00:33:55,842 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:34:00,812 [INFO] [24] Image saved: storage\images\video_24_scene_0.png
+2025-11-14 00:34:00,827 [INFO] Video 24: 29% - generating_media - Generating audio 2/5...
+2025-11-14 00:34:00,827 [INFO] [24] Generating audio for scene 2/5
+2025-11-14 00:34:03,627 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:34:05,491 [INFO] [24] Audio saved: storage\audio\video_24_scene_1.mp3
+2025-11-14 00:34:05,505 [INFO] Video 24: 44% - generating_media - Generating image 2/5...
+2025-11-14 00:34:05,506 [INFO] [24] Generating image for scene 2/5
+2025-11-14 00:34:30,966 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:34:37,237 [INFO] [24] Image saved: storage\images\video_24_scene_1.png
+2025-11-14 00:34:37,251 [INFO] Video 24: 33% - generating_media - Generating audio 3/5...
+2025-11-14 00:34:37,251 [INFO] [24] Generating audio for scene 3/5
+2025-11-14 00:34:40,186 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:34:41,751 [INFO] [24] Audio saved: storage\audio\video_24_scene_2.mp3
+2025-11-14 00:34:41,765 [INFO] Video 24: 48% - generating_media - Generating image 3/5...
+2025-11-14 00:34:41,765 [INFO] [24] Generating image for scene 3/5
+2025-11-14 00:34:55,235 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:34:59,370 [INFO] [24] Image saved: storage\images\video_24_scene_2.png
+2025-11-14 00:34:59,374 [INFO] Video 24: 37% - generating_media - Generating audio 4/5...
+2025-11-14 00:34:59,374 [INFO] [24] Generating audio for scene 4/5
+2025-11-14 00:35:01,791 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:35:02,986 [INFO] [24] Audio saved: storage\audio\video_24_scene_3.mp3
+2025-11-14 00:35:03,002 [INFO] Video 24: 52% - generating_media - Generating image 4/5...
+2025-11-14 00:35:03,002 [INFO] [24] Generating image for scene 4/5
+2025-11-14 00:35:16,331 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:35:22,968 [INFO] [24] Image saved: storage\images\video_24_scene_3.png
+2025-11-14 00:35:22,976 [INFO] Video 24: 41% - generating_media - Generating audio 5/5...
+2025-11-14 00:35:22,976 [INFO] [24] Generating audio for scene 5/5
+2025-11-14 00:35:25,139 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 00:35:26,175 [INFO] [24] Audio saved: storage\audio\video_24_scene_4.mp3
+2025-11-14 00:35:26,188 [INFO] Video 24: 56% - generating_media - Generating image 5/5...
+2025-11-14 00:35:26,188 [INFO] [24] Generating image for scene 5/5
+2025-11-14 00:35:48,476 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 00:35:52,900 [INFO] [24] Image saved: storage\images\video_24_scene_4.png
+2025-11-14 00:35:52,914 [INFO] Video 24: 65% - media_complete - All audio and images ready!
+2025-11-14 00:35:52,922 [INFO] Creating final video for video 24...
+2025-11-14 00:35:52,934 [INFO] Video 24: 70% - assembling_video - Assembling video from scenes...
+2025-11-14 00:35:53,677 [INFO] Video 24: 73% - assembling_video - Scene 1/5 ready
+2025-11-14 00:35:54,384 [INFO] Video 24: 76% - assembling_video - Scene 2/5 ready
+2025-11-14 00:35:54,958 [INFO] Video 24: 79% - assembling_video - Scene 3/5 ready
+2025-11-14 00:35:55,621 [INFO] Video 24: 82% - assembling_video - Scene 4/5 ready
+2025-11-14 00:35:56,104 [INFO] Video 24: 85% - assembling_video - Scene 5/5 ready
+2025-11-14 00:35:56,105 [INFO] Adjusted total length from 69.4s to ~60s
+2025-11-14 00:35:56,529 [INFO] Video 24: 90% - rendering_video - Rendering final video...
+2025-11-14 00:37:34,828 [INFO] Video 24: 98% - video_complete - Video created successfully!
+2025-11-14 00:37:34,828 [INFO] Video saved: storage\videos\video_24_20251114_003556.mp4
+2025-11-14 00:37:34,828 [INFO] Uploading video 24 to YouTube...
+2025-11-14 00:37:34,832 [INFO] Video 24: 96% - uploading - Uploading to YouTube...
+2025-11-14 00:37:34,836 [INFO] file_cache is only supported with oauth2client<4.0.0
+2025-11-14 00:37:41,652 [INFO] Video 24: 100% - complete - Upload complete!
+2025-11-14 00:37:41,652 [INFO] Uploaded successfully: https://www.youtube.com/watch?v=0GHxXv0XTcg
+2025-11-14 00:37:41,660 [INFO] Video 24: 100% - complete - Video generation complete!
+2025-11-14 09:53:20,668 [INFO] \U0001f525 generate_video_task STARTED for video 25
+2025-11-14 09:53:20,692 [INFO] Video 25: 1% - started - Task launched
+2025-11-14 09:53:20,696 [INFO] Generating script for video 25: the future of ai 
+2025-11-14 09:53:20,712 [INFO] Video 25: 10% - generating_script - Creating script from your prompt...
+2025-11-14 09:53:28,669 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-14 09:53:28,709 [INFO] Video 25: 20% - script_complete - Script generated successfully!
+2025-11-14 09:53:28,709 [INFO] Script generated for 25
+2025-11-14 09:53:28,713 [INFO] Generating audio + images for video 25...
+2025-11-14 09:53:28,721 [INFO] Video 25: 25% - generating_media - Creating audio and visuals...
+2025-11-14 09:53:28,721 [WARNING] Invalid voice 'male_en', defaulting to 'alloy'
+2025-11-14 09:53:28,721 [INFO] Video 25: 25% - generating_media - Generating audio 1/5...
+2025-11-14 09:53:28,725 [INFO] [25] Generating audio for scene 1/5
+2025-11-14 09:53:31,206 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 09:53:32,537 [INFO] [25] Audio saved: storage\audio\video_25_scene_0.mp3
+2025-11-14 09:53:32,545 [INFO] Video 25: 40% - generating_media - Generating image 1/5...
+2025-11-14 09:53:32,545 [INFO] [25] Generating image for scene 1/5
+2025-11-14 09:53:46,253 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 09:53:51,804 [INFO] [25] Image saved: storage\images\video_25_scene_0.png
+2025-11-14 09:53:51,818 [INFO] Video 25: 29% - generating_media - Generating audio 2/5...
+2025-11-14 09:53:51,822 [INFO] [25] Generating audio for scene 2/5
+2025-11-14 09:53:54,906 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 09:53:55,793 [INFO] [25] Audio saved: storage\audio\video_25_scene_1.mp3
+2025-11-14 09:53:55,805 [INFO] Video 25: 44% - generating_media - Generating image 2/5...
+2025-11-14 09:53:55,805 [INFO] [25] Generating image for scene 2/5
+2025-11-14 09:54:10,579 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 09:54:26,449 [INFO] [25] Image saved: storage\images\video_25_scene_1.png
+2025-11-14 09:54:26,461 [INFO] Video 25: 33% - generating_media - Generating audio 3/5...
+2025-11-14 09:54:26,461 [INFO] [25] Generating audio for scene 3/5
+2025-11-14 09:54:29,163 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 09:54:31,125 [INFO] [25] Audio saved: storage\audio\video_25_scene_2.mp3
+2025-11-14 09:54:31,137 [INFO] Video 25: 48% - generating_media - Generating image 3/5...
+2025-11-14 09:54:31,137 [INFO] [25] Generating image for scene 3/5
+2025-11-14 09:54:42,990 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 09:55:03,784 [INFO] [25] Image saved: storage\images\video_25_scene_2.png
+2025-11-14 09:55:03,801 [INFO] Video 25: 37% - generating_media - Generating audio 4/5...
+2025-11-14 09:55:03,805 [INFO] [25] Generating audio for scene 4/5
+2025-11-14 09:55:07,869 [INFO] HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-11-14 09:55:08,914 [INFO] [25] Audio saved: storage\audio\video_25_scene_3.mp3
+2025-11-14 09:55:08,930 [INFO] Video 25: 52% - generating_media - Generating image 4/5...
+2025-11-14 09:55:08,930 [INFO] [25] Generating image for scene 4/5
+2025-11-14 09:55:19,579 [INFO] HTTP Request: POST https://api.openai.com/v1/images/generations "HTTP/1.1 200 OK"
+2025-11-14 09:56:37,153 [ERROR] Image generation failed for video 25, scene 3: HTTPSConnectionPool(host='oaidalleapiprodscus.blob.core.windows.net', port=443): Read timed out.
+2025-11-14 09:56:37,481 [ERROR] Video generation failed for 25: HTTPSConnectionPool(host='oaidalleapiprodscus.blob.core.windows.net', port=443): Read timed out.
+2025-11-14 09:56:37,505 [INFO] Video 25: 0% - failed - Error: HTTPSConnectionPool(host='oaidalleapiprodscus.blob.core.windows.net', port=443): Read timed out.

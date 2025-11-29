@@ -1,0 +1,1865 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TubeMate.ai - AI Video Generator</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        /* ============================================
+           DESIGN TOKENS & THEME COLORS
+           ============================================ */
+        :root {
+            --primary: #6366f1;
+            --primary-light: #818cf8;
+            --secondary: #ec4899;
+            --accent: #14b8a6;
+            --accent-light: #2dd4bf;
+            --dark: #0f172a;
+            --darker: #020617;
+            --glass: rgba(255, 255, 255, 0.08);
+            --glass-border: rgba(255, 255, 255, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, var(--darker) 0%, #1a1f3a 50%, var(--dark) 100%);
+            color: #f1f5f9;
+            overflow-x: hidden;
+        }
+
+        /* ============================================
+           GLASSMORPHISM
+           ============================================ */
+        .glass {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+        }
+
+        .glass-button {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            border-radius: 12px;
+            padding: 12px 32px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-button::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transform: rotate(45deg);
+            animation: shimmer 3s infinite;
+        }
+
+        .glass-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 50px rgba(99, 102, 241, 0.6), 0 0 30px rgba(236, 72, 153, 0.3);
+        }
+
+        .glass-button:active {
+            transform: translateY(0);
+        }
+
+        /* ============================================
+           ANIMATIONS
+           ============================================ */
+        @keyframes shimmer {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeOut {
+            from {
+                opacity: 1;
+            }
+            to {
+                opacity: 0;
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes float-delayed {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes rotate-slow {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes gradient-shift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes glow-pulse {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+            }
+            50% {
+                box-shadow: 0 0 40px rgba(99, 102, 241, 0.8), 0 0 80px rgba(99, 102, 241, 0.4);
+            }
+        }
+
+        @keyframes scale-in {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes pulse-text {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+
+        @keyframes welcome-slide-up {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes welcome-fade-out {
+            from {
+                opacity: 1;
+                transform: scale(1);
+            }
+            to {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #6366f1, #ec4899, #14b8a6, #6366f1);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradient-shift 6s ease infinite;
+        }
+
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.6s ease-out;
+        }
+
+        .scroll-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .float-card {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .float-card-delayed {
+            animation: float-delayed 4s ease-in-out infinite;
+        }
+
+        /* ============================================
+           WELCOME SPLASH SCREEN
+           ============================================ */
+        .welcome-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(135deg, var(--darker) 0%, #1a1f3a 50%, var(--dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 2rem;
+            z-index: 9999;
+            animation: welcome-fade-out 0.8s ease forwards;
+            animation-delay: 2.2s;
+        }
+
+        .welcome-screen.hidden {
+            display: none;
+        }
+
+        .welcome-text {
+            font-size: 4rem;
+            font-weight: bold;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .welcome-text-main {
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: welcome-slide-up 0.8s ease;
+        }
+
+        .welcome-text-sub {
+            color: #cbd5e1;
+            font-size: 1.2rem;
+            font-weight: 300;
+            animation: welcome-slide-up 0.8s ease 0.2s both;
+        }
+
+        .welcome-loader {
+            width: 60px;
+            height: 60px;
+            border: 3px solid rgba(99, 102, 241, 0.2);
+            border-top: 3px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1.5s linear infinite, welcome-slide-up 0.8s ease 0.4s both;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* ============================================
+           PROCESSING LOADER
+           ============================================ */
+        .loader-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            gap: 2rem;
+        }
+
+        .neon-ring-loader {
+            position: relative;
+            width: 120px;
+            height: 120px;
+        }
+
+        .neon-ring-loader::before,
+        .neon-ring-loader::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            border: 3px solid transparent;
+        }
+
+        .neon-ring-loader::before {
+            border-top: 3px solid var(--primary);
+            border-right: 3px solid var(--primary);
+            animation: spin 1.5s linear infinite;
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.8);
+        }
+
+        .neon-ring-loader::after {
+            border-bottom: 3px solid var(--secondary);
+            border-left: 3px solid var(--secondary);
+            animation: spin 2s linear infinite reverse;
+            box-shadow: 0 0 20px rgba(236, 72, 153, 0.8);
+        }
+
+        .loader-dots {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .loader-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            animation: bounce 1.4s infinite;
+            box-shadow: 0 0 10px rgba(99, 102, 241, 0.6);
+        }
+
+        .loader-dot:nth-child(1) { animation-delay: -0.32s; }
+        .loader-dot:nth-child(2) { animation-delay: -0.16s; }
+
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0) translateY(0); }
+            40% { transform: scale(1) translateY(-10px); }
+        }
+
+        /* ============================================
+           TOAST NOTIFICATIONS
+           ============================================ */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            padding: 1rem 1.5rem;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            color: #f1f5f9;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            z-index: 9998;
+            animation: slideInUp 0.3s ease;
+            max-width: 400px;
+            word-wrap: break-word;
+        }
+
+        .toast.success {
+            border-left: 4px solid var(--accent);
+        }
+
+        .toast.error {
+            border-left: 4px solid #ef4444;
+        }
+
+        .toast.info {
+            border-left: 4px solid var(--primary);
+        }
+
+        /* ============================================
+           MODAL OVERLAY
+           ============================================ */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            z-index: 100;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(26, 31, 58, 0.95));
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 2rem;
+            max-width: 600px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            animation: scale-in 0.3s ease;
+            position: relative;
+        }
+
+        .modal-close-btn {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: none;
+            border: none;
+            color: #cbd5e1;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .modal-close-btn:hover {
+            color: #f1f5f9;
+        }
+
+        /* ============================================
+           FORM STYLES
+           ============================================ */
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--primary-light);
+        }
+
+        .form-input,
+        .form-select {
+            padding: 0.75rem 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            color: #f1f5f9;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .form-input:focus,
+        .form-select:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.08);
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+        }
+
+        .form-input::placeholder {
+            color: rgba(241, 245, 249, 0.5);
+        }
+
+        .form-select option {
+            background: var(--dark);
+            color: #f1f5f9;
+        }
+
+        .checkbox-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin: 1rem 0;
+        }
+
+        .checkbox-wrapper input {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: var(--primary);
+        }
+
+        .checkbox-wrapper label {
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        /* ============================================
+           HEADER/NAVIGATION
+           ============================================ */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            z-index: 50;
+            padding: 1rem 0;
+        }
+
+        .header-content {
+            max-width: 7xl;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-light);
+        }
+
+        .nav-cta {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        /* ============================================
+           PRICING SECTION
+           ============================================ */
+        .pricing-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .pricing-card.featured {
+            border-color: var(--primary);
+            box-shadow: 0 0 40px rgba(99, 102, 241, 0.3);
+            transform: scale(1.05);
+        }
+
+        .pricing-card:hover {
+            border-color: var(--secondary);
+            box-shadow: 0 0 30px rgba(236, 72, 153, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .pricing-card.featured:hover {
+            transform: scale(1.05) translateY(-5px);
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 1rem 0;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .pricing-features {
+            text-align: left;
+            margin: 2rem 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .pricing-features li {
+            list-style: none;
+            display: flex;
+            gap: 0.75rem;
+            align-items: flex-start;
+        }
+
+        .pricing-features li::before {
+            content: '✓';
+            color: var(--accent-light);
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        /* ============================================
+           FEATURE CARD
+           ============================================ */
+        .feature-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        /* ============================================
+           STEP BADGE
+           ============================================ */
+        .step-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
+        }
+
+        /* ============================================
+           TESTIMONIAL CARD
+           ============================================ */
+        .testimonial-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--secondary);
+            box-shadow: 0 0 25px rgba(236, 72, 153, 0.2);
+        }
+
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-quote {
+            font-style: italic;
+            margin-bottom: 1rem;
+            color: #cbd5e1;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        /* ============================================
+           VIDEO PLAYER & METADATA
+           ============================================ */
+        .video-player {
+            width: 100%;
+            max-width: 800px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 50px rgba(99, 102, 241, 0.2);
+        }
+
+        .metadata-section {
+            background: var(--glass);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 1rem;
+            margin-top: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .metadata-section:hover {
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .metadata-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .metadata-content.open {
+            max-height: 500px;
+        }
+
+        .metadata-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .metadata-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--primary-light);
+        }
+
+        .metadata-value {
+            font-size: 0.95rem;
+            color: #f1f5f9;
+            word-break: break-all;
+        }
+
+        /* ============================================
+           BUTTON STYLES
+           ============================================ */
+        .button-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+
+        .secondary-button {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #f1f5f9;
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .secondary-button:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.25);
+            transform: translateY(-2px);
+        }
+
+        /* ============================================
+           HERO SVG ANIMATION
+           ============================================ */
+        .hero-canvas {
+            width: 100%;
+            max-width: 500px;
+            height: 400px;
+        }
+
+        /* ============================================
+           CTA SECTIONS
+           ============================================ */
+        .cta-section {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(236, 72, 153, 0.05));
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 20px;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin: 3rem 0;
+        }
+
+        /* ============================================
+           RESPONSIVE
+           ============================================ */
+        @media (max-width: 768px) {
+            .glass-button {
+                padding: 10px 24px;
+                font-size: 0.95rem;
+            }
+
+            .neon-ring-loader {
+                width: 80px;
+                height: 80px;
+            }
+
+            .toast {
+                bottom: 1rem;
+                right: 1rem;
+                max-width: 90vw;
+            }
+
+            .hero-canvas {
+                max-width: 300px;
+                height: 250px;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+
+            .pricing-card.featured:hover {
+                transform: translateY(-5px);
+            }
+
+            .welcome-text {
+                font-size: 2.5rem;
+            }
+        }
+        .processing-wrapper {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+
+}
+
+/* Main centered modal */
+.processing-box {
+  width: 75%;
+  max-width: 800px;
+  background: rgba(20, 25, 45, 0.7);
+  border-radius: 30px;
+  padding: 60px 40px;
+  text-align: center;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Spinner */
+.loader-circle {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 6px solid #222842;
+  border-top-color: #ff55dd;
+  border-right-color: #4466ff;
+  animation: spin 1.2s linear infinite, glowPulse 2s infinite;
+  margin: 0 auto 25px auto;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 85, 221, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(68, 102, 255, 0.8);
+  }
+}
+
+/* Text styles */
+.processing-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.processing-sub {
+  font-size: 15px;
+  color: #c9c9c9;
+}
+
+/* Cute dots animation */
+.dots {
+  margin: 14px 0;
+}
+.dots span {
+  width: 10px;
+  height: 10px;
+  background: #ff55dd;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 4px;
+  animation: dotPulse 0.7s infinite alternate;
+}
+
+.dots span:nth-child(2) {
+  animation-delay: 0.25s;
+}
+
+@keyframes dotPulse {
+  from { opacity: 0.3; transform: scale(0.7); }
+  to   { opacity: 1;   transform: scale(1);   }
+}
+
+/* Status text */
+.processing-status {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+    </style>
+</head>
+<body>
+    <!-- ============================================
+         WELCOME SPLASH SCREEN
+         ============================================ -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-text">
+            <div class="welcome-text-main">Welcome to</div>
+            <div class="welcome-text-main">TubeMate.ai</div>
+            <div class="welcome-text-sub">Create AI Videos in Minutes</div>
+        </div>
+        <div class="welcome-loader"></div>
+    </div>
+
+    <!-- ============================================
+         HEADER / NAVIGATION
+         ============================================ -->
+    <header id="mainHeader">
+        <div class="header-content">
+            <div class="logo">TubeMate.ai</div>
+            <nav class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how">How It Works</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#testimonials">Reviews</a>
+            </nav>
+            <div class="nav-cta">
+                <button class="glass-button" id="navGetStarted" style="padding: 10px 24px; font-size: 0.95rem;">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================
+         MAIN CONTENT (Hidden by welcome screen)
+         ============================================ -->
+    <main>
+        <!-- HERO SECTION -->
+        <section class="pt-40 pb-20 md:pb-32 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h1 class="text-5xl md:text-7xl font-bold mb-6 gradient-text leading-tight text-balance">
+                            Create AI Videos Instantly
+                        </h1>
+                        <p class="text-lg md:text-xl text-slate-300 mb-4">
+                            Transform your ideas into stunning videos in minutes, not hours.
+                        </p>
+                        <p class="text-sm md:text-base text-slate-400 mb-8">
+                            Powered by cutting-edge AI technology with one-click YouTube upload
+                        </p>
+                        <div class="flex gap-4 flex-wrap">
+                            <button class="glass-button text-lg px-8 py-3" id="heroGetStarted">
+                                Get Started Free
+                            </button>
+                            <button class="secondary-button text-lg px-8 py-3">
+                                Watch Demo
+                            </button>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <canvas id="heroCanvas" class="hero-canvas mx-auto opacity-80"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="py-20 md:py-32 px-4 border-t border-slate-700/50">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 text-center scroll-reveal">
+                    What is <span class="gradient-text">TubeMate.ai</span>?
+                </h2>
+                <p class="text-center text-slate-300 max-w-2xl mx-auto mb-12 scroll-reveal">
+                    TubeMate.ai is your all-in-one platform for creating professional AI-generated videos. No video editing skills required.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="scroll-reveal">
+                        <h3 class="text-2xl font-bold mb-4">Why Choose TubeMate?</h3>
+                        <ul class="space-y-3">
+                            <li class="flex gap-3">
+                                <span class="text-accent-light text-xl">✓</span>
+                                <span>AI-powered script generation in seconds</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-accent-light text-xl">✓</span>
+                                <span>Professional visuals and voiceovers included</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-accent-light text-xl">✓</span>
+                                <span>One-click YouTube upload</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-accent-light text-xl">✓</span>
+                                <span>No technical skills needed</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="relative scroll-reveal">
+                        <div class="glass p-8 rounded-2xl float-card">
+                            <p class="text-sm text-slate-400">Featured on</p>
+                            <p class="text-3xl font-bold mt-2 gradient-text">ProductHunt</p>
+                            <p class="text-slate-300 mt-4">4.9★ Rating from 200+ creators</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section id="features" class="py-20 md:py-32 px-4 border-t border-slate-700/50">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 text-center scroll-reveal">
+                    Powerful Features
+                </h2>
+                <p class="text-center text-slate-300 max-w-2xl mx-auto mb-16 scroll-reveal">
+                    Everything you need to create professional videos
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="feature-card scroll-reveal">
+                        <div class="feature-icon">🎬</div>
+                        <h3 class="text-xl font-bold mb-2">AI Script Generator</h3>
+                        <p class="text-slate-400">
+                            Automatically generate engaging scripts tailored to your topic
+                        </p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="feature-icon">🎨</div>
+                        <h3 class="text-xl font-bold mb-2">Multiple Styles</h3>
+                        <p class="text-slate-400">
+                            Choose from various video styles: tutorial, educational, entertaining
+                        </p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="feature-icon">🔊</div>
+                        <h3 class="text-xl font-bold mb-2">Natural Voiceovers</h3>
+                        <p class="text-slate-400">
+                            Multiple languages and voice options for authentic narration
+                        </p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="feature-icon">▶️</div>
+                        <h3 class="text-xl font-bold mb-2">Instant Upload</h3>
+                        <p class="text-slate-400">
+                            Publish directly to YouTube with a single click
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS SECTION -->
+        <section id="how" class="py-20 md:py-32 px-4 border-t border-slate-700/50">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 text-center scroll-reveal">
+                    How It Works
+                </h2>
+                <p class="text-center text-slate-300 max-w-2xl mx-auto mb-16 scroll-reveal">
+                    Three simple steps to create your first video
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center scroll-reveal">
+                        <div class="step-badge">1</div>
+                        <h3 class="text-2xl font-bold mb-3">Enter Your Topic</h3>
+                        <p class="text-slate-400">
+                            Describe what you want your video to be about. Our AI will handle the rest.
+                        </p>
+                    </div>
+                    <div class="text-center scroll-reveal">
+                        <div class="step-badge">2</div>
+                        <h3 class="text-2xl font-bold mb-3">AI Generates Content</h3>
+                        <p class="text-slate-400">
+                            Our AI creates the script, finds images, and generates voiceovers automatically.
+                        </p>
+                    </div>
+                    <div class="text-center scroll-reveal">
+                        <div class="step-badge">3</div>
+                        <h3 class="text-2xl font-bold mb-3">Upload & Share</h3>
+                        <p class="text-slate-400">
+                            Download your video or upload directly to YouTube instantly.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING SECTION -->
+        <section id="pricing" class="py-20 md:py-32 px-4 border-t border-slate-700/50">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 text-center scroll-reveal">
+                    Simple, Transparent Pricing
+                </h2>
+                <p class="text-center text-slate-300 max-w-2xl mx-auto mb-16 scroll-reveal">
+                    Choose the plan that fits your needs
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="pricing-card scroll-reveal">
+                        <h3 class="text-xl font-bold mb-2">Starter</h3>
+                        <div class="price">Free</div>
+                        <p class="text-slate-400 text-sm mb-4">Forever free</p>
+                        <ul class="pricing-features">
+                            <li>5 videos/month</li>
+                            <li>Basic styles</li>
+                            <li>Standard quality</li>
+                            <li>Community support</li>
+                        </ul>
+                        <button class="glass-button w-full mt-6">Get Started</button>
+                    </div>
+                    <div class="pricing-card featured scroll-reveal">
+                        <div style="background: linear-gradient(135deg, #6366f1, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.5rem;">MOST POPULAR</div>
+                        <h3 class="text-xl font-bold mb-2">Professional</h3>
+                        <div class="price">$29</div>
+                        <p class="text-slate-400 text-sm mb-4">/month</p>
+                        <ul class="pricing-features">
+                            <li>Unlimited videos</li>
+                            <li>All styles & effects</li>
+                            <li>4K quality</li>
+                            <li>Priority support</li>
+                            <li>YouTube auto-upload</li>
+                        </ul>
+                        <button class="glass-button w-full mt-6">Start Free Trial</button>
+                    </div>
+                    <div class="pricing-card scroll-reveal">
+                        <h3 class="text-xl font-bold mb-2">Enterprise</h3>
+                        <div class="price">Custom</div>
+                        <p class="text-slate-400 text-sm mb-4">For teams</p>
+                        <ul class="pricing-features">
+                            <li>Everything in Pro</li>
+                            <li>Custom branding</li>
+                            <li>Team collaboration</li>
+                            <li>Dedicated account manager</li>
+                            <li>API access</li>
+                        </ul>
+                        <button class="secondary-button w-full mt-6">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section id="testimonials" class="py-20 md:py-32 px-4 border-t border-slate-700/50">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 text-center scroll-reveal">
+                    Loved by Creators
+                </h2>
+                <p class="text-center text-slate-300 max-w-2xl mx-auto mb-16 scroll-reveal">
+                    Join thousands of creators saving time and money
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="testimonial-card scroll-reveal">
+                        <div class="testimonial-avatar">SJ</div>
+                        <p class="testimonial-quote">
+                            "TubeMate saved me 10 hours per week on video production. The quality is amazing!"
+                        </p>
+                        <p class="testimonial-author">Sarah Johnson</p>
+                        <p class="text-slate-400 text-sm">Content Creator</p>
+                    </div>
+                    <div class="testimonial-card scroll-reveal">
+                        <div class="testimonial-avatar">MB</div>
+                        <p class="testimonial-quote">
+                            "Finally, a tool that lets me focus on ideas instead of technical details."
+                        </p>
+                        <p class="testimonial-author">Marcus Brown</p>
+                        <p class="text-slate-400 text-sm">Entrepreneur</p>
+                    </div>
+                    <div class="testimonial-card scroll-reveal">
+                        <div class="testimonial-avatar">LC</div>
+                        <p class="testimonial-quote">
+                            "The YouTube integration is a game-changer. Publishing is now seamless."
+                        </p>
+                        <p class="testimonial-author">Lisa Chen</p>
+                        <p class="text-slate-400 text-sm">YouTuber</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA SECTION -->
+        <section class="py-20 md:py-32 px-4 border-t border-slate-700/50">
+            <div class="max-w-6xl mx-auto">
+                <div class="cta-section scroll-reveal">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text">
+                        Ready to Create Amazing Videos?
+                    </h2>
+                    <p class="text-lg text-slate-300 mb-8 max-w-2xl mx-auto">
+                        Join creators worldwide who are using TubeMate.ai to produce professional content in minutes.
+                    </p>
+                    <button class="glass-button text-lg px-8 py-3" id="finalCTA">
+                        Start Creating Now
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER SECTION -->
+        <footer class="py-16 px-4 border-t border-slate-700/50">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                    <div>
+                        <h3 class="font-bold text-lg mb-4 gradient-text">TubeMate.ai</h3>
+                        <p class="text-slate-400 text-sm">Creating videos has never been easier</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4">Product</h4>
+                        <ul class="space-y-2 text-slate-400 text-sm">
+                            <li><a href="#" class="hover:text-accent-light transition">Features</a></li>
+                            <li><a href="#" class="hover:text-accent-light transition">Pricing</a></li>
+                            <li><a href="#" class="hover:text-accent-light transition">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4">Company</h4>
+                        <ul class="space-y-2 text-slate-400 text-sm">
+                            <li><a href="#" class="hover:text-accent-light transition">About</a></li>
+                            <li><a href="#" class="hover:text-accent-light transition">Blog</a></li>
+                            <li><a href="#" class="hover:text-accent-light transition">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4">Legal</h4>
+                        <ul class="space-y-2 text-slate-400 text-sm">
+                            <li><a href="#" class="hover:text-accent-light transition">Privacy</a></li>
+                            <li><a href="#" class="hover:text-accent-light transition">Terms</a></li>
+                            <li><a href="#" class="hover:text-accent-light transition">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="border-t border-slate-700/50 pt-8 text-center text-slate-400 text-sm">
+                    <p>&copy; 2025 TubeMate.ai. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ============================================
+         GENERATOR MODAL
+         ============================================ -->
+    <div class="modal-overlay" id="generatorModal">
+        <div class="modal-content">
+            <button class="modal-close-btn" id="modalCloseBtn">×</button>
+            
+            <!-- FORM CONTENT -->
+            <div id="formContent">
+                <h2 class="text-3xl font-bold mb-2 gradient-text">Create Your Video</h2>
+                <p class="text-slate-400 mb-8">Fill in the details below to generate your video</p>
+
+                <form id="videoForm">
+                    <div class="form-group">
+                        <label class="form-label">Topic</label>
+                        <input 
+                            type="text" 
+                            id="topicInput" 
+                            class="form-input"
+                            placeholder="e.g., How to make pizza"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Style</label>
+                        <select id="styleSelect" class="form-select" required>
+                            <option value="">Select a style...</option>
+                            <option value="tutorial">Tutorial</option>
+                            <option value="educational">Educational</option>
+                            <option value="entertaining">Entertaining</option>
+                            <option value="product_demo">Product Demo</option>
+                            <option value="news">News</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Duration (seconds)</label>
+                        <input 
+                            type="number" 
+                            id="durationInput" 
+                            class="form-input"
+                            placeholder="60"
+                            min="30"
+                            max="600"
+                            value="60"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Voice</label>
+                        <select id="voiceSelect" class="form-select" required>
+                            <option value="">Select a voice...</option>
+                            <option value="male_en">Male (English)</option>
+                            <option value="female_en">Female (English)</option>
+                            <option value="male_deep">Male (Deep)</option>
+                            <option value="female_soft">Female (Soft)</option>
+                        </select>
+                    </div>
+
+                    <div class="checkbox-wrapper">
+                        <input 
+                            type="checkbox" 
+                            id="uploadCheckbox"
+                            checked
+                        >
+                        <label for="uploadCheckbox">Auto-upload to YouTube</label>
+                    </div>
+
+                    <button type="submit" class="glass-button w-full">
+                        Generate Video
+                    </button>
+                </form>
+            </div>
+
+            <!-- PROCESSING CONTENT -->
+            <div id="processingContent" class="processing-wrapper hidden">
+
+  <div class="processing-box">
+
+    <div class="loader-circle"></div>
+
+    <h2 class="processing-title">Generating your video...</h2>
+    <p class="processing-sub">please wait</p>
+
+    <div class="dots">
+      <span></span><span></span>
+    </div>
+
+    <p id="statusText" class="processing-status">Initializing...</p>
+
+  </div>
+</div>
+
+
+            <!-- RESULT CONTENT -->
+            <div id="resultContent" style="display: none;">
+                <h2 class="text-3xl font-bold mb-6 gradient-text">Your Video is Ready!</h2>
+
+                <video id="resultVideo" class="video-player mb-6" controls></video>
+
+                <div class="button-group">
+                    <button class="glass-button" id="downloadBtn" style="flex: 1;">
+                        Download
+                    </button>
+                    <button class="glass-button" id="uploadYoutubeBtn" style="flex: 1;">
+                        Upload to YouTube
+                    </button>
+                </div>
+
+                <button class="secondary-button w-full mt-4" id="createNewBtn">
+                    Create Another Video
+                </button>
+
+                <div id="youtubeLink" style="display: none;" class="mt-6 p-4 bg-green-500/10 border border-green-500/20 rounded-lg">
+    <p class="text-sm text-slate-400">YouTube Link:</p>
+    <a id="youtubeLinkA" href="#" target="_blank" class="text-green-400 hover:text-green-300 break-all block mt-2">
+        Loading...
+    </a>
+</div>
+
+
+                <div class="metadata-section" id="metadataToggle" style="margin-top: 2rem;">
+                    <div class="flex justify-between items-center">
+                        <span class="font-semibold">Video Details</span>
+                        <span id="metadataArrow" style="transition: transform 0.3s;">▼</span>
+                    </div>
+                    <div id="metadataContent" class="metadata-content">
+                        <div class="metadata-item">
+                            <span class="metadata-label">Script</span>
+                            <span id="metaScript" class="metadata-value">Loading...</span>
+                        </div>
+                        <div class="metadata-item">
+                            <span class="metadata-label">Style</span>
+                            <span id="metaStyle" class="metadata-value">Loading...</span>
+                        </div>
+                        <div class="metadata-item">
+                            <span class="metadata-label">Duration</span>
+                            <span id="metaDuration" class="metadata-value">Loading...</span>
+                        </div>
+                        <div class="metadata-item">
+                            <span class="metadata-label">Voice</span>
+                            <span id="metaVoice" class="metadata-value">Loading...</span>
+                        </div>
+                        <div class="metadata-item">
+                            <span class="metadata-label">Created</span>
+                            <span id="metaCreated" class="metadata-value">Loading...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        // Configuration
+        const API_BASE = 'http://localhost:8000'; // Change to your FastAPI backend URL
+        let currentJobId = null;
+        let pollingInterval = null;
+
+        // State management
+        const state = {
+            currentView: 'form',
+            formData: {},
+            videoData: null
+        };
+
+        // ============================================
+        // WELCOME SCREEN
+        // ============================================
+
+        function hideWelcomeScreen() {
+            const welcomeScreen = document.getElementById('welcomeScreen');
+            setTimeout(() => {
+                welcomeScreen.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }, 2200);
+        }
+
+        // ============================================
+        // UTILITY FUNCTIONS
+        // ============================================
+
+        function showToast(message, type = 'info') {
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            toast.textContent = message;
+            document.body.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.animation = 'fadeOut 0.3s ease';
+                setTimeout(() => toast.remove(), 300);
+            }, 4000);
+        }
+
+        function openGeneratorModal() {
+            // document.getElementById('generatorModal').classList.add('active');
+            // document.body.style.overflow = 'hidden';
+            document.getElementById('generatorModal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+
+    // Force reset to form view
+    showFormView();
+        }
+
+        function closeGeneratorModal() {
+            document.getElementById('generatorModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+            if (pollingInterval) clearInterval(pollingInterval);
+            resetFormView();
+        }
+
+        function showFormView() {
+            document.getElementById('formContent').style.display = 'block';
+            document.getElementById('processingContent').style.display = 'none';
+            document.getElementById('resultContent').style.display = 'none';
+            state.currentView = 'form';
+        }
+
+        function showProcessingView() {
+            document.getElementById('formContent').style.display = 'none';
+            document.getElementById('processingContent').style.display = 'flex';
+            document.getElementById('resultContent').style.display = 'none';
+            state.currentView = 'processing';
+        }
+
+        function showResultView() {
+            document.getElementById('formContent').style.display = 'none';
+            document.getElementById('processingContent').style.display = 'none';
+            document.getElementById('resultContent').style.display = 'block';
+            state.currentView = 'result';
+        }
+
+        function resetFormView() {
+            currentJobId = null;
+            document.getElementById('videoForm').reset();
+            showFormView();
+        }
+
+        // ============================================
+        // SCROLL REVEAL ANIMATIONS
+        // ============================================
+
+        function setupScrollAnimations() {
+            const revealElements = document.querySelectorAll('.scroll-reveal');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+
+            revealElements.forEach(element => observer.observe(element));
+        }
+
+        // ============================================
+        // HERO CANVAS ANIMATION
+        // ============================================
+
+        function initHeroAnimation() {
+            const canvas = document.getElementById('heroCanvas');
+            if (!canvas) return;
+
+            const ctx = canvas.getContext('2d');
+            canvas.width = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+
+            let animationFrameId;
+            let time = 0;
+
+            function drawNeuralNodes() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+                const centerX = canvas.width / 2;
+                const centerY = canvas.height / 2;
+                const nodes = 6;
+                const radius = 80;
+                const pulseRadius = 120;
+
+                for (let i = 0; i < 3; i++) {
+                    const ringRadius = pulseRadius - (time * 2) % pulseRadius;
+                    const alpha = 1 - (ringRadius / pulseRadius);
+                    ctx.strokeStyle = `rgba(99, 102, 241, ${alpha * 0.6})`;
+                    ctx.lineWidth = 2;
+                    ctx.beginPath();
+                    ctx.arc(centerX, centerY, ringRadius, 0, Math.PI * 2);
+                    ctx.stroke();
+                }
+
+                const nodePositions = [];
+                for (let i = 0; i < nodes; i++) {
+                    const angle = (i / nodes) * Math.PI * 2 + time * 0.01;
+                    const x = centerX + Math.cos(angle) * radius;
+                    const y = centerY + Math.sin(angle) * radius;
+                    nodePositions.push({ x, y });
+
+                    ctx.fillStyle = `hsl(${270 + (i * 30)}, 100%, 60%)`;
+                    ctx.shadowColor = `hsl(${270 + (i * 30)}, 100%, 60%)`;
+                    ctx.shadowBlur = 10;
+                    ctx.beginPath();
+                    ctx.arc(x, y, 8, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                ctx.strokeStyle = 'rgba(99, 102, 241, 0.3)';
+                ctx.lineWidth = 1;
+                for (let i = 0; i < nodePositions.length; i++) {
+                    const next = (i + 1) % nodePositions.length;
+                    ctx.beginPath();
+                    ctx.moveTo(nodePositions[i].x, nodePositions[i].y);
+                    ctx.lineTo(nodePositions[next].x, nodePositions[next].y);
+                    ctx.stroke();
+                }
+
+                ctx.fillStyle = 'rgba(236, 72, 153, 0.3)';
+                ctx.shadowColor = 'rgba(236, 72, 153, 0.8)';
+                ctx.shadowBlur = 30;
+                ctx.beginPath();
+                ctx.arc(centerX, centerY, 20 + Math.sin(time * 0.01) * 5, 0, Math.PI * 2);
+                ctx.fill();
+
+                time += 1;
+                animationFrameId = requestAnimationFrame(drawNeuralNodes);
+            }
+
+            drawNeuralNodes();
+        }
+
+        // ============================================
+        // MODAL CONTROLS
+        // ============================================
+
+        document.querySelectorAll('[id*="GetStarted"], [id*="CTA"]').forEach(btn => {
+            btn.addEventListener('click', openGeneratorModal);
+        });
+
+        document.getElementById('modalCloseBtn').addEventListener('click', closeGeneratorModal);
+
+        document.getElementById('generatorModal').addEventListener('click', (e) => {
+            if (e.target === document.getElementById('generatorModal')) {
+                closeGeneratorModal();
+            }
+        });
+
+        // ============================================
+        // FORM HANDLING
+        // ============================================
+
+        document.getElementById('videoForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = {
+    prompt: document.getElementById('topicInput').value,
+    style: document.getElementById('styleSelect').value,
+    duration: parseInt(document.getElementById('durationInput').value),
+    voice: document.getElementById('voiceSelect').value,
+    upload: document.getElementById('uploadCheckbox').checked
+};
+
+
+            state.formData = formData;
+
+            try {
+                showProcessingView();
+
+                const response = await fetch(`${API_BASE}/generate/`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+
+                if (!response.ok) throw new Error('Failed to start video generation');
+
+                const data = await response.json();
+                currentJobId = data.video_id;
+
+// Start polling every 1.5 seconds
+pollingInterval = setInterval(() => {
+    pollProgress(currentJobId);
+}, 1500);
+
+// Also call once immediately
+pollProgress(currentJobId);
+            } catch (error) {
+                showToast(`Error: ${error.message}`, 'error');
+                showFormView();
+            }
+            
+        });
+
+        // ============================================
+        // PROGRESS POLLING
+        // ============================================
+
+//        async function pollProgress(currentJobId) {
+//   console.log("Polling:", currentJobId);
+
+//   try {
+//     const res = await fetch(`${API_BASE}/progress/${currentJobId}`);
+//     const data = await res.json();
+
+//     // Update status text
+//     if (data.message) {
+//       document.getElementById("statusText").textContent = data.message;
+//     }
+
+//     // Completed
+//     if (data.status === "complete" || data.progress >= 100) {
+//       clearInterval(pollingInterval); // FIXED
+//       document.getElementById("statusText").textContent = "Finalizing...";
+
+//       setTimeout(() => {
+//         loadResults();                // FIXED (was showResult(id))
+//       }, 800);
+//       return;
+//     }
+
+//     // Failed
+//     if (data.status === "failed") {
+//       clearInterval(pollingInterval); // FIXED
+//       document.getElementById("statusText").textContent = "Failed. Please try again.";
+//       return;
+//     }
+
+//   } catch (err) {
+//     console.error("Polling error:", err);
+//   }
+// }
+async function pollProgress(currentJobId) {
+  try {
+    const res = await fetch(`${API_BASE}/progress/${currentJobId}`);
+    const data = await res.json();
+
+    if (data.message) {
+      document.getElementById("statusText").textContent = data.message;
+    }
+
+    if (data.status === "complete" || data.progress >= 100) {
+      clearInterval(pollingInterval);
+      document.getElementById("statusText").textContent = "Finalizing...";
+      setTimeout(() => loadResults(), 800);
+    }
+
+    if (data.status === "failed") {
+      clearInterval(pollingInterval);
+      document.getElementById("statusText").textContent =
+        "Failed. Please try again.";
+    }
+  } catch (err) {
+    console.error("Polling error:", err);
+  }
+}
+
+        // LOAD RESULTS
+        // ============================================
+
+        async function loadResults() {
+            try {
+                const response = await fetch(`${API_BASE}/video/${currentJobId}`);
+                if (!response.ok) throw new Error('Failed to fetch video data');
+
+                state.videoData = await response.json();
+
+                document.getElementById('metaScript').textContent = state.videoData.script?.substring(0, 100) + '...' || 'N/A';
+                document.getElementById('metaStyle').textContent = state.videoData.style || 'N/A';
+                document.getElementById('metaDuration').textContent = (state.videoData.duration || 0) + 's';
+                document.getElementById('metaVoice').textContent = state.videoData.voice || 'N/A';
+                document.getElementById('metaCreated').textContent = new Date(state.videoData.created_at).toLocaleString();
+
+                const videoPlayer = document.getElementById('resultVideo');
+                videoPlayer.src = `${API_BASE}/download/${currentJobId}`;
+
+                if (state.videoData.youtube_url) {
+                    document.getElementById('youtubeLink').style.display = 'block';
+                    const linkEl = document.getElementById('youtubeLinkA');
+                    linkEl.href = state.videoData.youtube_url;
+                    linkEl.textContent = state.videoData.youtube_url;
+                }
+
+                showResultView();
+                showToast('Video ready!', 'success');
+            } catch (error) {
+                showToast(`Error loading results: ${error.message}`, 'error');
+                showFormView();
+            }
+        }
+
+        // ============================================
+        // DOWNLOAD & UPLOAD HANDLERS
+        // ============================================
+
+        document.getElementById('downloadBtn').addEventListener('click', () => {
+            const link = document.createElement('a');
+            link.href = `${API_BASE}/download/${currentJobId}`;
+            link.download = `video-${currentJobId}.mp4`;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast('Download started', 'success');
+        });
+
+        document.getElementById('uploadYoutubeBtn').addEventListener('click', async () => {
+            try {
+                showToast('Uploading to YouTube…', 'info');
+                const response = await fetch(`${API_BASE}/upload/${currentJobId}`, {
+                    method: 'POST'
+                });
+
+                if (!response.ok) throw new Error('Upload failed');
+
+                const data = await response.json();
+                if (data.youtube_url) {
+                    document.getElementById('youtubeLink').style.display = 'block';
+                    const linkEl = document.getElementById('youtubeLinkA');
+                    linkEl.href = data.youtube_url;
+                    linkEl.textContent = data.youtube_url;
+                    showToast('Successfully uploaded to YouTube!', 'success');
+                }
+            } catch (error) {
+                showToast(`Upload error: ${error.message}`, 'error');
+            }
+        });
+
+
+        document.getElementById('createNewBtn').addEventListener('click', () => {
+            resetFormView();
+        });
+
+        // ============================================
+        // METADATA TOGGLE
+        // ============================================
+
+        document.getElementById('metadataToggle').addEventListener('click', () => {
+            const content = document.getElementById('metadataContent');
+            const arrow = document.getElementById('metadataArrow');
+            content.classList.toggle('open');
+            arrow.style.transform = content.classList.contains('open') ? 'rotate(180deg)' : 'rotate(0deg)';
+        });
+
+        // ============================================
+        // INITIALIZE
+        // ============================================
+
+        document.addEventListener('DOMContentLoaded', () => {
+            hideWelcomeScreen();
+            initHeroAnimation();
+            setupScrollAnimations();
+        });
+    </script>
+</body>
+</html>
